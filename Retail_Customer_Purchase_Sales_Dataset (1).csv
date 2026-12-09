@@ -1,0 +1,1001 @@
+Transaction_ID,Date,Customer_ID,City,Customer_Segment,Product,Category,Quantity,Unit_Price,Discount_Percent,Sales
+TXN0001,2025-05-06,CUST036,Aurangabad,New,Wireless Mouse,Electronics,3,599,0,1797.0
+TXN0002,2025-01-16,CUST056,Mumbai,Loyal,USB Cable,Electronics,1,299,0,299.0
+TXN0003,2025-08-03,CUST115,Latur,Returning,Keyboard,Electronics,5,899,0,4495.0
+TXN0004,2025-06-24,CUST040,Mumbai,Returning,Keyboard,Electronics,4,899,0,3596.0
+TXN0005,2025-02-19,CUST217,Nashik,Loyal,Wireless Mouse,Electronics,4,599,0,2396.0
+TXN0006,2025-10-02,CUST250,Nagpur,New,Water Bottle,Home & Kitchen,4,399,0,1596.0
+TXN0007,2025-04-09,CUST018,Pune,Loyal,Storage Box,Home & Kitchen,5,699,15,2970.75
+TXN0008,2025-04-30,CUST098,Nashik,Returning,Jacket,Clothing,1,2499,0,2499.0
+TXN0009,2025-07-01,CUST172,Nashik,Loyal,Mixer,Home & Kitchen,3,2199,0,6597.0
+TXN0010,2025-05-06,CUST119,Nagpur,Returning,Keyboard,Electronics,5,899,0,4495.0
+TXN0011,2025-04-28,CUST207,Nashik,Returning,Jacket,Clothing,1,2499,0,2499.0
+TXN0012,2025-10-18,CUST081,Mumbai,Loyal,Water Bottle,Home & Kitchen,2,399,15,678.3
+TXN0013,2025-03-15,CUST036,Mumbai,Loyal,Biography,Books,4,349,0,1396.0
+TXN0014,2025-07-24,CUST057,Mumbai,Loyal,Cookware Set,Home & Kitchen,5,1799,0,8995.0
+TXN0015,2025-02-26,CUST161,Mumbai,Loyal,Fiction Book,Books,1,299,0,299.0
+TXN0016,2025-07-15,CUST120,Latur,Returning,Fiction Book,Books,4,299,10,1076.4
+TXN0017,2025-05-17,CUST088,Pune,Returning,Wireless Mouse,Electronics,5,599,15,2545.75
+TXN0018,2025-01-02,CUST225,Aurangabad,Returning,Notebook,Books,4,99,15,336.6
+TXN0019,2025-11-24,CUST156,Mumbai,New,T-Shirt,Clothing,3,499,10,1347.3
+TXN0020,2025-09-29,CUST154,Nashik,Returning,Mixer,Home & Kitchen,5,2199,0,10995.0
+TXN0021,2025-06-07,CUST015,Mumbai,Loyal,Wireless Mouse,Electronics,3,599,0,1797.0
+TXN0022,2025-02-05,CUST197,Mumbai,New,Wireless Mouse,Electronics,4,599,10,2156.4
+TXN0023,2025-09-28,CUST109,Mumbai,Loyal,Notebook,Books,3,99,10,267.3
+TXN0024,2025-12-10,CUST096,Nagpur,Loyal,Jacket,Clothing,4,2499,15,8496.6
+TXN0025,2025-04-26,CUST087,Pune,Loyal,Fiction Book,Books,2,299,0,598.0
+TXN0026,2025-02-06,CUST162,Pune,New,Jeans,Clothing,1,1299,15,1104.15
+TXN0027,2025-02-06,CUST061,Nashik,Loyal,Wireless Mouse,Electronics,3,599,10,1617.3
+TXN0028,2025-03-09,CUST240,Latur,Loyal,Notebook,Books,5,99,15,420.75
+TXN0029,2025-07-28,CUST025,Pune,Loyal,Notebook,Books,4,99,0,396.0
+TXN0030,2025-07-30,CUST222,Aurangabad,New,Exam Guide,Books,4,399,5,1516.2
+TXN0031,2025-06-23,CUST064,Mumbai,New,Wireless Mouse,Electronics,4,599,0,2396.0
+TXN0032,2025-04-04,CUST119,Mumbai,New,Notebook,Books,4,99,0,396.0
+TXN0033,2025-11-30,CUST215,Pune,New,Fiction Book,Books,1,299,10,269.1
+TXN0034,2025-09-06,CUST055,Nagpur,New,Jeans,Clothing,4,1299,5,4936.2
+TXN0035,2025-07-19,CUST238,Nagpur,Returning,Sneakers,Clothing,1,1999,0,1999.0
+TXN0036,2025-04-08,CUST056,Pune,Loyal,Biography,Books,2,349,0,698.0
+TXN0037,2025-01-26,CUST123,Latur,Loyal,Headphones,Electronics,1,1499,10,1349.1
+TXN0038,2025-02-11,CUST018,Latur,New,T-Shirt,Clothing,5,499,0,2495.0
+TXN0039,2025-10-19,CUST149,Latur,New,Sneakers,Clothing,1,1999,0,1999.0
+TXN0040,2025-10-17,CUST081,Nashik,New,USB Cable,Electronics,5,299,10,1345.5
+TXN0041,2025-07-22,CUST172,Aurangabad,Returning,Mixer,Home & Kitchen,3,2199,0,6597.0
+TXN0042,2025-01-05,CUST160,Latur,New,Exam Guide,Books,1,399,5,379.05
+TXN0043,2025-05-16,CUST239,Nashik,New,Keyboard,Electronics,5,899,0,4495.0
+TXN0044,2025-03-22,CUST214,Latur,Loyal,Jacket,Clothing,3,2499,5,7122.15
+TXN0045,2025-06-03,CUST027,Mumbai,Returning,Water Bottle,Home & Kitchen,5,399,15,1695.75
+TXN0046,2025-03-21,CUST073,Latur,New,Wireless Mouse,Electronics,5,599,0,2995.0
+TXN0047,2025-09-16,CUST065,Pune,New,Mixer,Home & Kitchen,3,2199,5,6267.15
+TXN0048,2025-01-02,CUST198,Mumbai,Loyal,Exam Guide,Books,1,399,0,399.0
+TXN0049,2025-10-10,CUST110,Latur,New,Mixer,Home & Kitchen,4,2199,15,7476.6
+TXN0050,2025-10-07,CUST214,Nashik,Loyal,Wireless Mouse,Electronics,2,599,0,1198.0
+TXN0051,2025-01-22,CUST094,Pune,Returning,Sneakers,Clothing,2,1999,0,3998.0
+TXN0052,2025-07-01,CUST227,Nagpur,Loyal,Jeans,Clothing,1,1299,10,1169.1
+TXN0053,2025-04-01,CUST007,Mumbai,Loyal,Jeans,Clothing,2,1299,5,2468.1
+TXN0054,2025-05-17,CUST202,Aurangabad,New,Cookware Set,Home & Kitchen,2,1799,0,3598.0
+TXN0055,2025-04-24,CUST210,Nagpur,Returning,Fiction Book,Books,4,299,0,1196.0
+TXN0056,2025-01-13,CUST050,Nagpur,Returning,Mixer,Home & Kitchen,2,2199,15,3738.3
+TXN0057,2025-06-29,CUST131,Nagpur,Loyal,Water Bottle,Home & Kitchen,3,399,15,1017.45
+TXN0058,2025-05-14,CUST149,Nashik,New,Water Bottle,Home & Kitchen,1,399,0,399.0
+TXN0059,2025-06-10,CUST156,Latur,New,USB Cable,Electronics,3,299,5,852.15
+TXN0060,2025-01-23,CUST112,Pune,Loyal,Notebook,Books,3,99,15,252.45
+TXN0061,2025-02-05,CUST236,Nashik,Loyal,Jacket,Clothing,4,2499,15,8496.6
+TXN0062,2025-09-17,CUST171,Nagpur,Returning,Water Bottle,Home & Kitchen,3,399,0,1197.0
+TXN0063,2025-03-07,CUST108,Aurangabad,Returning,Exam Guide,Books,5,399,0,1995.0
+TXN0064,2025-10-08,CUST078,Nashik,New,Jacket,Clothing,4,2499,0,9996.0
+TXN0065,2025-08-15,CUST173,Mumbai,Loyal,Exam Guide,Books,4,399,5,1516.2
+TXN0066,2025-05-26,CUST170,Aurangabad,Loyal,Notebook,Books,1,99,10,89.1
+TXN0067,2025-12-11,CUST058,Mumbai,New,Water Bottle,Home & Kitchen,2,399,0,798.0
+TXN0068,2025-09-01,CUST218,Pune,Returning,Wireless Mouse,Electronics,2,599,10,1078.2
+TXN0069,2025-09-11,CUST063,Mumbai,Loyal,Notebook,Books,4,99,5,376.2
+TXN0070,2025-04-23,CUST206,Aurangabad,Loyal,Wireless Mouse,Electronics,4,599,0,2396.0
+TXN0071,2025-05-08,CUST117,Mumbai,Returning,Fiction Book,Books,5,299,0,1495.0
+TXN0072,2025-09-16,CUST213,Latur,Returning,Cookware Set,Home & Kitchen,5,1799,5,8545.25
+TXN0073,2025-05-13,CUST216,Aurangabad,Returning,Sneakers,Clothing,4,1999,0,7996.0
+TXN0074,2025-08-14,CUST183,Nashik,New,Notebook,Books,3,99,0,297.0
+TXN0075,2025-10-04,CUST036,Mumbai,New,Storage Box,Home & Kitchen,3,699,0,2097.0
+TXN0076,2025-02-02,CUST105,Nashik,Loyal,Notebook,Books,2,99,5,188.1
+TXN0077,2025-04-16,CUST100,Latur,Loyal,Biography,Books,1,349,5,331.55
+TXN0078,2025-01-04,CUST077,Nagpur,Returning,USB Cable,Electronics,4,299,0,1196.0
+TXN0079,2025-05-20,CUST125,Pune,Returning,Sneakers,Clothing,2,1999,5,3798.1
+TXN0080,2025-08-28,CUST160,Latur,New,Cookware Set,Home & Kitchen,2,1799,0,3598.0
+TXN0081,2025-11-26,CUST035,Nagpur,New,Fiction Book,Books,1,299,5,284.05
+TXN0082,2025-06-17,CUST117,Nashik,Returning,Headphones,Electronics,4,1499,0,5996.0
+TXN0083,2025-05-10,CUST121,Pune,Loyal,Exam Guide,Books,4,399,0,1596.0
+TXN0084,2025-11-29,CUST200,Aurangabad,New,Headphones,Electronics,2,1499,0,2998.0
+TXN0085,2025-01-11,CUST040,Mumbai,New,Keyboard,Electronics,2,899,10,1618.2
+TXN0086,2025-04-22,CUST180,Nashik,Returning,Fiction Book,Books,5,299,5,1420.25
+TXN0087,2025-06-09,CUST149,Pune,Returning,T-Shirt,Clothing,2,499,0,998.0
+TXN0088,2025-02-08,CUST177,Aurangabad,New,Biography,Books,2,349,10,628.2
+TXN0089,2025-03-03,CUST201,Pune,Returning,Headphones,Electronics,5,1499,10,6745.5
+TXN0090,2025-09-17,CUST088,Pune,Returning,Exam Guide,Books,1,399,15,339.15
+TXN0091,2025-07-05,CUST229,Nagpur,Loyal,Fiction Book,Books,4,299,15,1016.6
+TXN0092,2025-09-25,CUST070,Latur,Loyal,Sneakers,Clothing,2,1999,15,3398.3
+TXN0093,2025-10-31,CUST083,Mumbai,New,Biography,Books,4,349,0,1396.0
+TXN0094,2025-08-26,CUST157,Aurangabad,Returning,Cookware Set,Home & Kitchen,2,1799,10,3238.2
+TXN0095,2025-06-16,CUST125,Mumbai,Returning,Water Bottle,Home & Kitchen,4,399,0,1596.0
+TXN0096,2025-11-02,CUST226,Nashik,Loyal,Storage Box,Home & Kitchen,3,699,15,1782.45
+TXN0097,2025-05-04,CUST105,Nagpur,Loyal,Keyboard,Electronics,1,899,15,764.15
+TXN0098,2025-08-18,CUST024,Nashik,New,Sneakers,Clothing,4,1999,0,7996.0
+TXN0099,2025-12-06,CUST095,Nagpur,Loyal,Notebook,Books,3,99,10,267.3
+TXN0100,2025-06-19,CUST180,Nagpur,Returning,Cookware Set,Home & Kitchen,5,1799,0,8995.0
+TXN0101,2025-03-03,CUST050,Nashik,New,Storage Box,Home & Kitchen,2,699,15,1188.3
+TXN0102,2025-09-05,CUST186,Latur,Loyal,Jeans,Clothing,2,1299,0,2598.0
+TXN0103,2025-06-01,CUST093,Mumbai,Returning,Water Bottle,Home & Kitchen,2,399,0,798.0
+TXN0104,2025-01-24,CUST142,Nashik,Loyal,Keyboard,Electronics,3,899,0,2697.0
+TXN0105,2025-01-07,CUST073,Nagpur,Returning,Sneakers,Clothing,1,1999,10,1799.1
+TXN0106,2025-01-27,CUST241,Nagpur,New,Exam Guide,Books,2,399,0,798.0
+TXN0107,2025-02-07,CUST162,Aurangabad,New,USB Cable,Electronics,4,299,10,1076.4
+TXN0108,2025-06-05,CUST064,Pune,Loyal,Jeans,Clothing,5,1299,0,6495.0
+TXN0109,2025-07-14,CUST233,Nagpur,Returning,Notebook,Books,5,99,5,470.25
+TXN0110,2025-11-14,CUST157,Aurangabad,New,Exam Guide,Books,5,399,0,1995.0
+TXN0111,2025-12-05,CUST041,Mumbai,New,Jeans,Clothing,3,1299,0,3897.0
+TXN0112,2025-07-29,CUST177,Latur,Returning,Keyboard,Electronics,1,899,5,854.05
+TXN0113,2025-05-28,CUST073,Aurangabad,Returning,Water Bottle,Home & Kitchen,2,399,15,678.3
+TXN0114,2025-11-17,CUST170,Mumbai,Returning,Keyboard,Electronics,3,899,10,2427.3
+TXN0115,2025-05-17,CUST019,Pune,New,Keyboard,Electronics,2,899,0,1798.0
+TXN0116,2025-03-05,CUST177,Nashik,Loyal,Storage Box,Home & Kitchen,4,699,5,2656.2
+TXN0117,2025-10-04,CUST113,Pune,Loyal,Exam Guide,Books,5,399,5,1895.25
+TXN0118,2025-11-06,CUST007,Pune,New,USB Cable,Electronics,3,299,0,897.0
+TXN0119,2025-01-21,CUST121,Latur,Loyal,Headphones,Electronics,5,1499,0,7495.0
+TXN0120,2025-10-27,CUST163,Nagpur,New,Exam Guide,Books,2,399,5,758.1
+TXN0121,2025-06-20,CUST172,Pune,New,Exam Guide,Books,4,399,0,1596.0
+TXN0122,2025-05-28,CUST242,Nagpur,Loyal,Cookware Set,Home & Kitchen,4,1799,15,6116.6
+TXN0123,2025-06-11,CUST083,Pune,Returning,USB Cable,Electronics,1,299,0,299.0
+TXN0124,2025-01-28,CUST133,Nashik,Loyal,USB Cable,Electronics,4,299,0,1196.0
+TXN0125,2025-04-15,CUST141,Mumbai,Returning,Biography,Books,1,349,0,349.0
+TXN0126,2025-01-15,CUST156,Mumbai,Loyal,Biography,Books,1,349,15,296.65
+TXN0127,2025-01-08,CUST105,Pune,New,Jacket,Clothing,5,2499,10,11245.5
+TXN0128,2025-11-28,CUST128,Aurangabad,Returning,USB Cable,Electronics,1,299,0,299.0
+TXN0129,2025-08-30,CUST117,Latur,New,Cookware Set,Home & Kitchen,4,1799,0,7196.0
+TXN0130,2025-09-18,CUST226,Mumbai,New,Notebook,Books,5,99,15,420.75
+TXN0131,2025-09-17,CUST211,Pune,Returning,Cookware Set,Home & Kitchen,3,1799,0,5397.0
+TXN0132,2025-08-17,CUST124,Nashik,Returning,Cookware Set,Home & Kitchen,2,1799,10,3238.2
+TXN0133,2025-04-07,CUST062,Latur,Returning,Biography,Books,3,349,15,889.95
+TXN0134,2025-06-12,CUST122,Aurangabad,Returning,Sneakers,Clothing,1,1999,15,1699.15
+TXN0135,2025-01-19,CUST129,Latur,Returning,Notebook,Books,4,99,0,396.0
+TXN0136,2025-09-27,CUST004,Aurangabad,New,USB Cable,Electronics,1,299,5,284.05
+TXN0137,2025-08-29,CUST087,Latur,Loyal,Notebook,Books,1,99,0,99.0
+TXN0138,2025-12-12,CUST098,Nashik,Loyal,Fiction Book,Books,3,299,10,807.3
+TXN0139,2025-02-05,CUST162,Aurangabad,Returning,Fiction Book,Books,5,299,0,1495.0
+TXN0140,2025-02-20,CUST181,Pune,Returning,T-Shirt,Clothing,4,499,15,1696.6
+TXN0141,2025-01-24,CUST204,Pune,Returning,Jacket,Clothing,1,2499,0,2499.0
+TXN0142,2025-03-16,CUST136,Nagpur,Loyal,Storage Box,Home & Kitchen,4,699,0,2796.0
+TXN0143,2025-02-10,CUST223,Nagpur,Loyal,Jeans,Clothing,2,1299,10,2338.2
+TXN0144,2025-03-15,CUST119,Aurangabad,Returning,Sneakers,Clothing,5,1999,0,9995.0
+TXN0145,2025-08-27,CUST174,Latur,New,Exam Guide,Books,1,399,0,399.0
+TXN0146,2025-10-28,CUST164,Nagpur,Loyal,USB Cable,Electronics,3,299,0,897.0
+TXN0147,2025-04-12,CUST219,Nagpur,New,Cookware Set,Home & Kitchen,3,1799,5,5127.15
+TXN0148,2025-07-03,CUST076,Aurangabad,Returning,Sneakers,Clothing,5,1999,10,8995.5
+TXN0149,2025-01-05,CUST222,Aurangabad,Loyal,USB Cable,Electronics,3,299,10,807.3
+TXN0150,2025-04-28,CUST206,Nashik,New,USB Cable,Electronics,3,299,10,807.3
+TXN0151,2025-11-18,CUST232,Aurangabad,Loyal,Jacket,Clothing,2,2499,0,4998.0
+TXN0152,2025-01-18,CUST094,Aurangabad,New,Headphones,Electronics,4,1499,10,5396.4
+TXN0153,2025-08-01,CUST052,Mumbai,Loyal,Headphones,Electronics,3,1499,0,4497.0
+TXN0154,2025-05-12,CUST248,Nashik,Loyal,Storage Box,Home & Kitchen,2,699,5,1328.1
+TXN0155,2025-02-08,CUST194,Mumbai,Loyal,Water Bottle,Home & Kitchen,4,399,0,1596.0
+TXN0156,2025-07-22,CUST068,Latur,New,Exam Guide,Books,1,399,0,399.0
+TXN0157,2025-10-27,CUST211,Aurangabad,Returning,Exam Guide,Books,3,399,5,1137.15
+TXN0158,2025-01-13,CUST227,Latur,Returning,Keyboard,Electronics,4,899,10,3236.4
+TXN0159,2025-12-25,CUST167,Nagpur,New,T-Shirt,Clothing,4,499,0,1996.0
+TXN0160,2025-06-05,CUST030,Pune,New,T-Shirt,Clothing,1,499,5,474.05
+TXN0161,2025-07-09,CUST244,Aurangabad,Loyal,Sneakers,Clothing,4,1999,15,6796.6
+TXN0162,2025-12-02,CUST214,Nagpur,Loyal,Notebook,Books,4,99,0,396.0
+TXN0163,2025-12-20,CUST056,Nagpur,Returning,Exam Guide,Books,1,399,0,399.0
+TXN0164,2025-12-18,CUST140,Aurangabad,Returning,Jacket,Clothing,1,2499,0,2499.0
+TXN0165,2025-04-08,CUST243,Nagpur,New,USB Cable,Electronics,3,299,0,897.0
+TXN0166,2025-06-20,CUST033,Latur,New,T-Shirt,Clothing,1,499,0,499.0
+TXN0167,2025-04-21,CUST085,Mumbai,Loyal,Keyboard,Electronics,5,899,0,4495.0
+TXN0168,2025-03-08,CUST065,Mumbai,New,Headphones,Electronics,2,1499,10,2698.2
+TXN0169,2025-07-03,CUST151,Nashik,New,Keyboard,Electronics,1,899,0,899.0
+TXN0170,2025-03-06,CUST108,Latur,New,Jacket,Clothing,1,2499,15,2124.15
+TXN0171,2025-07-05,CUST152,Pune,Returning,USB Cable,Electronics,4,299,10,1076.4
+TXN0172,2025-06-04,CUST165,Pune,New,T-Shirt,Clothing,5,499,5,2370.25
+TXN0173,2025-12-18,CUST126,Aurangabad,Returning,Biography,Books,4,349,0,1396.0
+TXN0174,2025-11-08,CUST017,Mumbai,Returning,Wireless Mouse,Electronics,3,599,0,1797.0
+TXN0175,2025-09-29,CUST117,Latur,Loyal,Cookware Set,Home & Kitchen,5,1799,0,8995.0
+TXN0176,2025-12-02,CUST225,Latur,Loyal,Fiction Book,Books,1,299,15,254.15
+TXN0177,2025-04-27,CUST087,Nagpur,Returning,Sneakers,Clothing,4,1999,5,7596.2
+TXN0178,2025-08-07,CUST171,Nashik,Returning,Fiction Book,Books,3,299,0,897.0
+TXN0179,2025-02-16,CUST024,Nagpur,New,Sneakers,Clothing,1,1999,0,1999.0
+TXN0180,2025-01-31,CUST245,Latur,Loyal,Mixer,Home & Kitchen,5,2199,10,9895.5
+TXN0181,2025-07-01,CUST241,Nagpur,Loyal,Water Bottle,Home & Kitchen,4,399,15,1356.6
+TXN0182,2025-06-09,CUST027,Latur,Loyal,Headphones,Electronics,5,1499,0,7495.0
+TXN0183,2025-04-25,CUST090,Latur,Returning,Jeans,Clothing,4,1299,0,5196.0
+TXN0184,2025-04-26,CUST217,Latur,Loyal,Headphones,Electronics,5,1499,5,7120.25
+TXN0185,2025-04-03,CUST180,Nashik,Returning,Headphones,Electronics,1,1499,0,1499.0
+TXN0186,2025-03-15,CUST169,Nagpur,New,Water Bottle,Home & Kitchen,2,399,10,718.2
+TXN0187,2025-09-29,CUST097,Nagpur,Returning,T-Shirt,Clothing,1,499,0,499.0
+TXN0188,2025-06-09,CUST084,Latur,Loyal,Mixer,Home & Kitchen,3,2199,15,5607.45
+TXN0189,2025-03-22,CUST013,Aurangabad,New,Wireless Mouse,Electronics,2,599,10,1078.2
+TXN0190,2025-09-06,CUST114,Nagpur,Returning,Cookware Set,Home & Kitchen,4,1799,10,6476.4
+TXN0191,2025-08-09,CUST073,Aurangabad,Loyal,T-Shirt,Clothing,3,499,0,1497.0
+TXN0192,2025-04-23,CUST154,Pune,New,Exam Guide,Books,1,399,5,379.05
+TXN0193,2025-03-12,CUST075,Nashik,New,Jacket,Clothing,2,2499,0,4998.0
+TXN0194,2025-03-31,CUST098,Latur,Loyal,USB Cable,Electronics,4,299,0,1196.0
+TXN0195,2025-07-23,CUST011,Nagpur,New,Jacket,Clothing,1,2499,15,2124.15
+TXN0196,2025-10-22,CUST147,Nagpur,Loyal,Fiction Book,Books,3,299,5,852.15
+TXN0197,2025-07-27,CUST248,Nashik,New,Exam Guide,Books,1,399,0,399.0
+TXN0198,2025-08-12,CUST063,Nagpur,Loyal,Exam Guide,Books,1,399,0,399.0
+TXN0199,2025-06-08,CUST087,Mumbai,Returning,Fiction Book,Books,4,299,15,1016.6
+TXN0200,2025-11-21,CUST136,Latur,New,T-Shirt,Clothing,5,499,0,2495.0
+TXN0201,2025-05-01,CUST038,Nashik,New,Storage Box,Home & Kitchen,2,699,0,1398.0
+TXN0202,2025-04-01,CUST127,Nagpur,Loyal,Jeans,Clothing,1,1299,15,1104.15
+TXN0203,2025-03-19,CUST018,Nagpur,Returning,Exam Guide,Books,3,399,5,1137.15
+TXN0204,2025-01-29,CUST130,Pune,Returning,Storage Box,Home & Kitchen,5,699,0,3495.0
+TXN0205,2025-01-30,CUST213,Nashik,New,Biography,Books,1,349,0,349.0
+TXN0206,2025-10-25,CUST245,Aurangabad,New,USB Cable,Electronics,4,299,10,1076.4
+TXN0207,2025-11-06,CUST129,Mumbai,New,Notebook,Books,3,99,5,282.15
+TXN0208,2025-02-13,CUST166,Mumbai,New,Fiction Book,Books,3,299,10,807.3
+TXN0209,2025-09-26,CUST157,Mumbai,Returning,Sneakers,Clothing,4,1999,10,7196.4
+TXN0210,2025-07-29,CUST174,Latur,New,Storage Box,Home & Kitchen,4,699,0,2796.0
+TXN0211,2025-02-18,CUST174,Nagpur,Returning,Water Bottle,Home & Kitchen,3,399,10,1077.3
+TXN0212,2025-02-11,CUST170,Mumbai,Returning,Mixer,Home & Kitchen,3,2199,10,5937.3
+TXN0213,2025-11-01,CUST241,Pune,Returning,Cookware Set,Home & Kitchen,2,1799,15,3058.3
+TXN0214,2025-12-10,CUST213,Aurangabad,Loyal,Exam Guide,Books,2,399,15,678.3
+TXN0215,2025-07-05,CUST093,Nashik,New,USB Cable,Electronics,5,299,0,1495.0
+TXN0216,2025-04-09,CUST036,Mumbai,New,Jacket,Clothing,4,2499,0,9996.0
+TXN0217,2025-10-04,CUST227,Latur,New,Water Bottle,Home & Kitchen,5,399,15,1695.75
+TXN0218,2025-07-12,CUST042,Mumbai,Loyal,Mixer,Home & Kitchen,5,2199,0,10995.0
+TXN0219,2025-07-30,CUST174,Aurangabad,New,Sneakers,Clothing,1,1999,0,1999.0
+TXN0220,2025-04-30,CUST062,Nashik,Returning,Exam Guide,Books,4,399,10,1436.4
+TXN0221,2025-08-14,CUST197,Nashik,Returning,Jacket,Clothing,5,2499,5,11870.25
+TXN0222,2025-11-06,CUST224,Nashik,New,Notebook,Books,2,99,0,198.0
+TXN0223,2025-02-22,CUST217,Latur,New,Exam Guide,Books,5,399,15,1695.75
+TXN0224,2025-05-20,CUST232,Latur,New,Water Bottle,Home & Kitchen,2,399,5,758.1
+TXN0225,2025-08-19,CUST239,Pune,Returning,Fiction Book,Books,2,299,0,598.0
+TXN0226,2025-07-11,CUST099,Pune,Returning,USB Cable,Electronics,5,299,0,1495.0
+TXN0227,2025-02-20,CUST167,Nashik,New,T-Shirt,Clothing,3,499,15,1272.45
+TXN0228,2025-08-30,CUST213,Mumbai,Loyal,T-Shirt,Clothing,3,499,15,1272.45
+TXN0229,2025-01-03,CUST005,Nashik,New,Biography,Books,5,349,0,1745.0
+TXN0230,2025-05-28,CUST078,Pune,New,Sneakers,Clothing,1,1999,0,1999.0
+TXN0231,2025-08-23,CUST029,Nagpur,Loyal,Sneakers,Clothing,5,1999,0,9995.0
+TXN0232,2025-05-30,CUST001,Latur,Returning,Keyboard,Electronics,2,899,5,1708.1
+TXN0233,2025-12-07,CUST022,Latur,Returning,Sneakers,Clothing,2,1999,15,3398.3
+TXN0234,2025-08-29,CUST163,Nagpur,Returning,Wireless Mouse,Electronics,4,599,0,2396.0
+TXN0235,2025-02-04,CUST062,Aurangabad,Loyal,Water Bottle,Home & Kitchen,3,399,0,1197.0
+TXN0236,2025-01-23,CUST140,Nashik,Loyal,Headphones,Electronics,2,1499,0,2998.0
+TXN0237,2025-11-20,CUST208,Mumbai,New,Sneakers,Clothing,4,1999,0,7996.0
+TXN0238,2025-04-14,CUST203,Mumbai,New,Fiction Book,Books,3,299,0,897.0
+TXN0239,2025-07-23,CUST122,Nashik,New,Storage Box,Home & Kitchen,5,699,10,3145.5
+TXN0240,2025-01-25,CUST085,Nashik,New,Jacket,Clothing,3,2499,15,6372.45
+TXN0241,2025-08-14,CUST087,Mumbai,Returning,Cookware Set,Home & Kitchen,4,1799,5,6836.2
+TXN0242,2025-05-17,CUST187,Nagpur,New,Exam Guide,Books,5,399,0,1995.0
+TXN0243,2025-05-31,CUST027,Pune,Returning,Notebook,Books,5,99,0,495.0
+TXN0244,2025-11-05,CUST110,Mumbai,Loyal,Storage Box,Home & Kitchen,4,699,15,2376.6
+TXN0245,2025-01-22,CUST223,Nashik,Loyal,Exam Guide,Books,4,399,15,1356.6
+TXN0246,2025-02-08,CUST164,Nagpur,Returning,Exam Guide,Books,1,399,15,339.15
+TXN0247,2025-11-08,CUST201,Nagpur,New,T-Shirt,Clothing,2,499,15,848.3
+TXN0248,2025-11-27,CUST093,Nagpur,Loyal,T-Shirt,Clothing,2,499,0,998.0
+TXN0249,2025-07-09,CUST114,Pune,Loyal,Keyboard,Electronics,4,899,0,3596.0
+TXN0250,2025-06-10,CUST072,Mumbai,New,Jacket,Clothing,4,2499,15,8496.6
+TXN0251,2025-09-23,CUST234,Latur,New,Keyboard,Electronics,4,899,5,3416.2
+TXN0252,2025-04-20,CUST074,Aurangabad,Returning,Storage Box,Home & Kitchen,4,699,10,2516.4
+TXN0253,2025-02-07,CUST045,Aurangabad,Returning,T-Shirt,Clothing,2,499,5,948.1
+TXN0254,2025-12-30,CUST141,Latur,Returning,Headphones,Electronics,3,1499,0,4497.0
+TXN0255,2025-07-05,CUST058,Pune,New,Mixer,Home & Kitchen,2,2199,10,3958.2
+TXN0256,2025-01-14,CUST142,Latur,Returning,Jeans,Clothing,4,1299,0,5196.0
+TXN0257,2025-02-14,CUST080,Nagpur,Loyal,Notebook,Books,5,99,0,495.0
+TXN0258,2025-10-22,CUST033,Nashik,Loyal,Biography,Books,4,349,0,1396.0
+TXN0259,2025-12-15,CUST089,Mumbai,Loyal,USB Cable,Electronics,4,299,10,1076.4
+TXN0260,2025-09-15,CUST213,Pune,Loyal,Jeans,Clothing,4,1299,0,5196.0
+TXN0261,2025-03-24,CUST240,Aurangabad,New,Jacket,Clothing,2,2499,0,4998.0
+TXN0262,2025-05-09,CUST163,Latur,Returning,Storage Box,Home & Kitchen,1,699,0,699.0
+TXN0263,2025-10-01,CUST129,Aurangabad,New,Jacket,Clothing,5,2499,0,12495.0
+TXN0264,2025-11-06,CUST216,Latur,New,Jeans,Clothing,5,1299,0,6495.0
+TXN0265,2025-11-25,CUST068,Aurangabad,New,Wireless Mouse,Electronics,1,599,10,539.1
+TXN0266,2025-11-18,CUST075,Aurangabad,Returning,Fiction Book,Books,4,299,10,1076.4
+TXN0267,2025-06-02,CUST019,Aurangabad,New,Notebook,Books,4,99,5,376.2
+TXN0268,2025-09-05,CUST053,Nashik,Loyal,Sneakers,Clothing,4,1999,5,7596.2
+TXN0269,2025-06-26,CUST034,Nashik,Loyal,Jacket,Clothing,3,2499,5,7122.15
+TXN0270,2025-08-27,CUST069,Nagpur,New,Headphones,Electronics,2,1499,0,2998.0
+TXN0271,2025-05-29,CUST222,Latur,Returning,T-Shirt,Clothing,1,499,5,474.05
+TXN0272,2025-10-23,CUST081,Mumbai,New,Jeans,Clothing,3,1299,15,3312.45
+TXN0273,2025-06-07,CUST006,Pune,Returning,Biography,Books,4,349,5,1326.2
+TXN0274,2025-10-26,CUST013,Pune,Returning,Notebook,Books,2,99,0,198.0
+TXN0275,2025-10-02,CUST217,Pune,Returning,Biography,Books,3,349,0,1047.0
+TXN0276,2025-07-26,CUST012,Nagpur,New,Jacket,Clothing,3,2499,0,7497.0
+TXN0277,2025-05-28,CUST099,Latur,Returning,Jacket,Clothing,5,2499,0,12495.0
+TXN0278,2025-02-19,CUST096,Nashik,Loyal,Water Bottle,Home & Kitchen,2,399,5,758.1
+TXN0279,2025-11-05,CUST103,Latur,New,Mixer,Home & Kitchen,2,2199,10,3958.2
+TXN0280,2025-06-20,CUST133,Nagpur,New,Wireless Mouse,Electronics,2,599,5,1138.1
+TXN0281,2025-06-13,CUST101,Latur,Loyal,Jacket,Clothing,5,2499,0,12495.0
+TXN0282,2025-09-18,CUST126,Aurangabad,Loyal,Storage Box,Home & Kitchen,5,699,10,3145.5
+TXN0283,2025-07-08,CUST173,Pune,Returning,Cookware Set,Home & Kitchen,1,1799,0,1799.0
+TXN0284,2025-08-31,CUST248,Aurangabad,Loyal,Water Bottle,Home & Kitchen,5,399,0,1995.0
+TXN0285,2025-09-03,CUST135,Aurangabad,Loyal,T-Shirt,Clothing,5,499,0,2495.0
+TXN0286,2025-01-17,CUST243,Aurangabad,New,Notebook,Books,2,99,10,178.2
+TXN0287,2025-06-10,CUST039,Nagpur,Loyal,T-Shirt,Clothing,4,499,5,1896.2
+TXN0288,2025-11-10,CUST224,Aurangabad,Loyal,Sneakers,Clothing,5,1999,5,9495.25
+TXN0289,2025-04-17,CUST084,Aurangabad,Returning,Keyboard,Electronics,5,899,10,4045.5
+TXN0290,2025-08-24,CUST088,Latur,Returning,Exam Guide,Books,2,399,10,718.2
+TXN0291,2025-05-07,CUST143,Nashik,New,Cookware Set,Home & Kitchen,2,1799,0,3598.0
+TXN0292,2025-12-20,CUST126,Nashik,Returning,Storage Box,Home & Kitchen,2,699,15,1188.3
+TXN0293,2025-03-04,CUST174,Latur,Returning,Storage Box,Home & Kitchen,3,699,10,1887.3
+TXN0294,2025-05-29,CUST074,Aurangabad,New,Exam Guide,Books,2,399,0,798.0
+TXN0295,2025-09-03,CUST052,Latur,Returning,Cookware Set,Home & Kitchen,3,1799,0,5397.0
+TXN0296,2025-11-12,CUST151,Mumbai,New,Mixer,Home & Kitchen,1,2199,15,1869.15
+TXN0297,2025-01-27,CUST106,Nashik,Loyal,Keyboard,Electronics,2,899,0,1798.0
+TXN0298,2025-01-03,CUST238,Mumbai,Returning,Fiction Book,Books,2,299,10,538.2
+TXN0299,2025-05-28,CUST074,Aurangabad,New,Biography,Books,2,349,0,698.0
+TXN0300,2025-01-20,CUST107,Mumbai,New,Keyboard,Electronics,5,899,0,4495.0
+TXN0301,2025-05-29,CUST003,Nashik,Loyal,Biography,Books,2,349,0,698.0
+TXN0302,2025-08-21,CUST140,Latur,Returning,Headphones,Electronics,3,1499,15,3822.45
+TXN0303,2025-04-09,CUST085,Mumbai,Loyal,Sneakers,Clothing,3,1999,0,5997.0
+TXN0304,2025-01-08,CUST087,Nashik,Loyal,Exam Guide,Books,2,399,15,678.3
+TXN0305,2025-11-24,CUST212,Nagpur,Loyal,Jeans,Clothing,5,1299,5,6170.25
+TXN0306,2025-12-09,CUST048,Mumbai,Returning,Water Bottle,Home & Kitchen,4,399,0,1596.0
+TXN0307,2025-05-14,CUST061,Nagpur,Returning,Mixer,Home & Kitchen,1,2199,5,2089.05
+TXN0308,2025-10-21,CUST067,Aurangabad,Returning,Storage Box,Home & Kitchen,5,699,0,3495.0
+TXN0309,2025-08-27,CUST041,Nagpur,Loyal,T-Shirt,Clothing,1,499,0,499.0
+TXN0310,2025-07-08,CUST057,Mumbai,New,Water Bottle,Home & Kitchen,3,399,10,1077.3
+TXN0311,2025-11-07,CUST107,Aurangabad,Loyal,Notebook,Books,4,99,0,396.0
+TXN0312,2025-12-15,CUST224,Pune,Loyal,Notebook,Books,2,99,10,178.2
+TXN0313,2025-10-16,CUST016,Latur,Loyal,Exam Guide,Books,1,399,0,399.0
+TXN0314,2025-06-17,CUST114,Pune,Loyal,Jeans,Clothing,2,1299,10,2338.2
+TXN0315,2025-09-19,CUST208,Pune,Returning,Sneakers,Clothing,1,1999,5,1899.05
+TXN0316,2025-10-16,CUST144,Nagpur,Loyal,Sneakers,Clothing,4,1999,0,7996.0
+TXN0317,2025-05-11,CUST191,Mumbai,Loyal,Water Bottle,Home & Kitchen,4,399,0,1596.0
+TXN0318,2025-06-26,CUST017,Latur,New,Wireless Mouse,Electronics,4,599,15,2036.6
+TXN0319,2025-05-27,CUST047,Mumbai,Loyal,USB Cable,Electronics,1,299,5,284.05
+TXN0320,2025-08-18,CUST097,Pune,Loyal,Exam Guide,Books,4,399,5,1516.2
+TXN0321,2025-04-02,CUST101,Latur,New,Jacket,Clothing,1,2499,10,2249.1
+TXN0322,2025-06-02,CUST173,Aurangabad,Loyal,T-Shirt,Clothing,1,499,5,474.05
+TXN0323,2025-05-07,CUST089,Mumbai,Returning,Biography,Books,2,349,5,663.1
+TXN0324,2025-12-05,CUST158,Pune,New,T-Shirt,Clothing,1,499,5,474.05
+TXN0325,2025-11-01,CUST115,Latur,Loyal,T-Shirt,Clothing,1,499,0,499.0
+TXN0326,2025-07-25,CUST060,Latur,New,Keyboard,Electronics,1,899,5,854.05
+TXN0327,2025-05-29,CUST209,Aurangabad,Loyal,Keyboard,Electronics,5,899,0,4495.0
+TXN0328,2025-06-04,CUST170,Latur,New,Storage Box,Home & Kitchen,2,699,0,1398.0
+TXN0329,2025-02-01,CUST243,Latur,Loyal,Exam Guide,Books,3,399,10,1077.3
+TXN0330,2025-09-11,CUST249,Nashik,Loyal,Sneakers,Clothing,5,1999,0,9995.0
+TXN0331,2025-07-29,CUST077,Nagpur,New,Exam Guide,Books,4,399,0,1596.0
+TXN0332,2025-06-03,CUST037,Nagpur,New,Notebook,Books,2,99,15,168.3
+TXN0333,2025-09-29,CUST100,Mumbai,Returning,Biography,Books,5,349,0,1745.0
+TXN0334,2025-08-19,CUST024,Latur,Loyal,Jacket,Clothing,1,2499,0,2499.0
+TXN0335,2025-07-13,CUST155,Latur,New,T-Shirt,Clothing,3,499,15,1272.45
+TXN0336,2025-12-10,CUST056,Nagpur,New,Keyboard,Electronics,5,899,10,4045.5
+TXN0337,2025-04-19,CUST247,Aurangabad,New,Storage Box,Home & Kitchen,1,699,0,699.0
+TXN0338,2025-12-27,CUST102,Mumbai,Loyal,Notebook,Books,5,99,0,495.0
+TXN0339,2025-08-27,CUST167,Nashik,Returning,Storage Box,Home & Kitchen,4,699,10,2516.4
+TXN0340,2025-09-12,CUST026,Aurangabad,Returning,Storage Box,Home & Kitchen,5,699,5,3320.25
+TXN0341,2025-06-10,CUST012,Latur,New,Mixer,Home & Kitchen,3,2199,5,6267.15
+TXN0342,2025-10-11,CUST149,Aurangabad,Returning,T-Shirt,Clothing,3,499,10,1347.3
+TXN0343,2025-06-18,CUST098,Latur,New,Mixer,Home & Kitchen,2,2199,0,4398.0
+TXN0344,2025-09-08,CUST165,Aurangabad,Returning,Exam Guide,Books,3,399,15,1017.45
+TXN0345,2025-03-28,CUST185,Latur,Returning,Notebook,Books,3,99,0,297.0
+TXN0346,2025-01-18,CUST242,Aurangabad,New,T-Shirt,Clothing,5,499,0,2495.0
+TXN0347,2025-11-19,CUST018,Aurangabad,New,USB Cable,Electronics,2,299,0,598.0
+TXN0348,2025-08-22,CUST016,Latur,Loyal,Keyboard,Electronics,5,899,0,4495.0
+TXN0349,2025-01-04,CUST142,Nagpur,New,Biography,Books,1,349,10,314.1
+TXN0350,2025-05-27,CUST129,Aurangabad,Loyal,Headphones,Electronics,5,1499,0,7495.0
+TXN0351,2025-02-19,CUST039,Mumbai,New,Notebook,Books,1,99,10,89.1
+TXN0352,2025-07-23,CUST096,Nagpur,Returning,Storage Box,Home & Kitchen,3,699,0,2097.0
+TXN0353,2025-12-17,CUST168,Aurangabad,New,Jeans,Clothing,3,1299,0,3897.0
+TXN0354,2025-07-13,CUST122,Pune,Loyal,USB Cable,Electronics,4,299,10,1076.4
+TXN0355,2025-09-13,CUST166,Nashik,Loyal,Keyboard,Electronics,1,899,5,854.05
+TXN0356,2025-04-19,CUST228,Latur,Returning,Wireless Mouse,Electronics,2,599,15,1018.3
+TXN0357,2025-12-17,CUST231,Latur,Loyal,Water Bottle,Home & Kitchen,1,399,0,399.0
+TXN0358,2025-01-09,CUST151,Mumbai,Loyal,Keyboard,Electronics,3,899,0,2697.0
+TXN0359,2025-03-25,CUST062,Latur,Returning,Fiction Book,Books,3,299,10,807.3
+TXN0360,2025-12-19,CUST021,Latur,Loyal,Cookware Set,Home & Kitchen,2,1799,15,3058.3
+TXN0361,2025-08-12,CUST215,Pune,Returning,Water Bottle,Home & Kitchen,1,399,0,399.0
+TXN0362,2025-11-21,CUST201,Nagpur,Returning,Exam Guide,Books,1,399,0,399.0
+TXN0363,2025-07-12,CUST048,Aurangabad,Loyal,Jacket,Clothing,5,2499,5,11870.25
+TXN0364,2025-06-01,CUST183,Pune,New,Fiction Book,Books,5,299,0,1495.0
+TXN0365,2025-12-31,CUST040,Aurangabad,Returning,Mixer,Home & Kitchen,4,2199,15,7476.6
+TXN0366,2025-02-16,CUST242,Nashik,Returning,Storage Box,Home & Kitchen,1,699,0,699.0
+TXN0367,2025-03-09,CUST048,Nagpur,Returning,Storage Box,Home & Kitchen,1,699,0,699.0
+TXN0368,2025-02-15,CUST142,Pune,Loyal,Fiction Book,Books,1,299,0,299.0
+TXN0369,2025-05-30,CUST100,Pune,Loyal,Cookware Set,Home & Kitchen,1,1799,5,1709.05
+TXN0370,2025-03-28,CUST069,Nashik,Returning,Jeans,Clothing,4,1299,0,5196.0
+TXN0371,2025-03-27,CUST071,Nagpur,Returning,Notebook,Books,1,99,5,94.05
+TXN0372,2025-05-09,CUST185,Aurangabad,Returning,Fiction Book,Books,3,299,0,897.0
+TXN0373,2025-03-11,CUST002,Nagpur,Returning,Sneakers,Clothing,1,1999,0,1999.0
+TXN0374,2025-06-21,CUST209,Aurangabad,Loyal,Exam Guide,Books,4,399,5,1516.2
+TXN0375,2025-11-05,CUST052,Nagpur,Returning,Jacket,Clothing,3,2499,15,6372.45
+TXN0376,2025-05-30,CUST178,Aurangabad,Returning,Sneakers,Clothing,3,1999,15,5097.45
+TXN0377,2025-05-24,CUST094,Pune,Loyal,Jacket,Clothing,4,2499,5,9496.2
+TXN0378,2025-01-14,CUST119,Aurangabad,New,Jeans,Clothing,5,1299,15,5520.75
+TXN0379,2025-07-29,CUST128,Mumbai,Loyal,Exam Guide,Books,1,399,15,339.15
+TXN0380,2025-12-04,CUST184,Nagpur,Returning,Mixer,Home & Kitchen,3,2199,0,6597.0
+TXN0381,2025-09-03,CUST103,Latur,Loyal,USB Cable,Electronics,5,299,10,1345.5
+TXN0382,2025-12-26,CUST153,Aurangabad,New,Fiction Book,Books,3,299,10,807.3
+TXN0383,2025-03-27,CUST157,Pune,Loyal,Keyboard,Electronics,3,899,15,2292.45
+TXN0384,2025-02-24,CUST026,Nashik,New,Exam Guide,Books,4,399,0,1596.0
+TXN0385,2025-07-20,CUST198,Aurangabad,Loyal,Sneakers,Clothing,3,1999,5,5697.15
+TXN0386,2025-09-05,CUST076,Nagpur,New,Jacket,Clothing,1,2499,0,2499.0
+TXN0387,2025-06-09,CUST117,Mumbai,Loyal,Keyboard,Electronics,3,899,0,2697.0
+TXN0388,2025-02-19,CUST185,Aurangabad,Returning,Exam Guide,Books,4,399,5,1516.2
+TXN0389,2025-01-23,CUST030,Pune,Returning,Water Bottle,Home & Kitchen,3,399,15,1017.45
+TXN0390,2025-09-22,CUST142,Mumbai,Returning,Keyboard,Electronics,2,899,0,1798.0
+TXN0391,2025-07-27,CUST048,Mumbai,Loyal,Biography,Books,2,349,15,593.3
+TXN0392,2025-11-11,CUST116,Latur,Returning,Biography,Books,1,349,0,349.0
+TXN0393,2025-04-16,CUST193,Aurangabad,New,Fiction Book,Books,2,299,0,598.0
+TXN0394,2025-06-16,CUST118,Pune,Returning,Keyboard,Electronics,3,899,0,2697.0
+TXN0395,2025-07-18,CUST101,Latur,New,Exam Guide,Books,5,399,10,1795.5
+TXN0396,2025-11-13,CUST209,Aurangabad,Loyal,Storage Box,Home & Kitchen,4,699,0,2796.0
+TXN0397,2025-06-10,CUST062,Nashik,New,Water Bottle,Home & Kitchen,2,399,0,798.0
+TXN0398,2025-09-19,CUST108,Latur,New,Jacket,Clothing,2,2499,5,4748.1
+TXN0399,2025-09-07,CUST138,Aurangabad,Loyal,Biography,Books,2,349,15,593.3
+TXN0400,2025-05-28,CUST048,Nashik,Returning,Jeans,Clothing,4,1299,0,5196.0
+TXN0401,2025-09-06,CUST050,Nagpur,Loyal,Headphones,Electronics,1,1499,0,1499.0
+TXN0402,2025-08-01,CUST216,Nagpur,Returning,Biography,Books,4,349,15,1186.6
+TXN0403,2025-01-16,CUST075,Pune,Returning,T-Shirt,Clothing,5,499,0,2495.0
+TXN0404,2025-08-23,CUST191,Nagpur,Loyal,Jacket,Clothing,2,2499,10,4498.2
+TXN0405,2025-10-06,CUST139,Pune,Loyal,Wireless Mouse,Electronics,3,599,0,1797.0
+TXN0406,2025-02-22,CUST213,Aurangabad,New,Notebook,Books,4,99,15,336.6
+TXN0407,2025-05-15,CUST221,Pune,Returning,Water Bottle,Home & Kitchen,4,399,0,1596.0
+TXN0408,2025-10-29,CUST090,Aurangabad,Loyal,Keyboard,Electronics,2,899,15,1528.3
+TXN0409,2025-03-13,CUST209,Mumbai,New,Notebook,Books,5,99,0,495.0
+TXN0410,2025-10-03,CUST083,Aurangabad,Returning,Storage Box,Home & Kitchen,5,699,0,3495.0
+TXN0411,2025-12-14,CUST035,Nagpur,New,Storage Box,Home & Kitchen,5,699,0,3495.0
+TXN0412,2025-05-08,CUST183,Nashik,New,Mixer,Home & Kitchen,2,2199,0,4398.0
+TXN0413,2025-10-23,CUST069,Aurangabad,Returning,Biography,Books,2,349,15,593.3
+TXN0414,2025-11-21,CUST104,Latur,Loyal,Biography,Books,1,349,0,349.0
+TXN0415,2025-09-07,CUST149,Pune,Loyal,Storage Box,Home & Kitchen,4,699,0,2796.0
+TXN0416,2025-02-02,CUST102,Mumbai,Returning,USB Cable,Electronics,3,299,10,807.3
+TXN0417,2025-06-15,CUST087,Latur,Loyal,Sneakers,Clothing,3,1999,0,5997.0
+TXN0418,2025-12-16,CUST012,Pune,Loyal,Sneakers,Clothing,3,1999,0,5997.0
+TXN0419,2025-03-22,CUST117,Pune,Returning,Fiction Book,Books,1,299,5,284.05
+TXN0420,2025-03-23,CUST024,Aurangabad,Returning,Jeans,Clothing,3,1299,0,3897.0
+TXN0421,2025-12-07,CUST043,Pune,Returning,Water Bottle,Home & Kitchen,3,399,15,1017.45
+TXN0422,2025-12-02,CUST181,Pune,New,Mixer,Home & Kitchen,4,2199,0,8796.0
+TXN0423,2025-03-09,CUST058,Latur,Loyal,Sneakers,Clothing,1,1999,10,1799.1
+TXN0424,2025-12-23,CUST210,Pune,Returning,Fiction Book,Books,1,299,0,299.0
+TXN0425,2025-04-28,CUST023,Aurangabad,New,Sneakers,Clothing,1,1999,5,1899.05
+TXN0426,2025-06-03,CUST098,Mumbai,Loyal,Headphones,Electronics,3,1499,0,4497.0
+TXN0427,2025-10-16,CUST157,Aurangabad,New,T-Shirt,Clothing,5,499,0,2495.0
+TXN0428,2025-11-18,CUST039,Nagpur,Loyal,Exam Guide,Books,2,399,15,678.3
+TXN0429,2025-02-21,CUST193,Pune,Loyal,Notebook,Books,1,99,0,99.0
+TXN0430,2025-06-11,CUST064,Nashik,Loyal,Exam Guide,Books,4,399,0,1596.0
+TXN0431,2025-11-04,CUST185,Latur,Returning,Keyboard,Electronics,5,899,10,4045.5
+TXN0432,2025-09-23,CUST131,Mumbai,Loyal,Headphones,Electronics,2,1499,10,2698.2
+TXN0433,2025-05-03,CUST099,Pune,New,Exam Guide,Books,1,399,5,379.05
+TXN0434,2025-01-07,CUST240,Nashik,New,Fiction Book,Books,5,299,0,1495.0
+TXN0435,2025-10-07,CUST045,Nagpur,New,Biography,Books,3,349,15,889.95
+TXN0436,2025-05-15,CUST011,Pune,Returning,Wireless Mouse,Electronics,1,599,0,599.0
+TXN0437,2025-12-26,CUST022,Aurangabad,Loyal,Cookware Set,Home & Kitchen,4,1799,5,6836.2
+TXN0438,2025-06-08,CUST131,Mumbai,New,Jacket,Clothing,1,2499,0,2499.0
+TXN0439,2025-11-21,CUST175,Aurangabad,New,Cookware Set,Home & Kitchen,5,1799,15,7645.75
+TXN0440,2025-01-30,CUST023,Nagpur,New,Cookware Set,Home & Kitchen,2,1799,0,3598.0
+TXN0441,2025-12-08,CUST169,Aurangabad,New,Fiction Book,Books,3,299,15,762.45
+TXN0442,2025-12-26,CUST042,Nagpur,Returning,Wireless Mouse,Electronics,2,599,0,1198.0
+TXN0443,2025-03-06,CUST200,Nashik,Loyal,Mixer,Home & Kitchen,3,2199,15,5607.45
+TXN0444,2025-08-08,CUST135,Pune,Returning,Wireless Mouse,Electronics,3,599,0,1797.0
+TXN0445,2025-09-19,CUST015,Nagpur,Loyal,USB Cable,Electronics,4,299,0,1196.0
+TXN0446,2025-05-11,CUST229,Latur,Loyal,Jacket,Clothing,2,2499,0,4998.0
+TXN0447,2025-01-02,CUST220,Pune,New,Keyboard,Electronics,5,899,0,4495.0
+TXN0448,2025-07-16,CUST046,Pune,Loyal,USB Cable,Electronics,3,299,0,897.0
+TXN0449,2025-05-08,CUST235,Aurangabad,Returning,Notebook,Books,3,99,5,282.15
+TXN0450,2025-07-10,CUST129,Aurangabad,New,Water Bottle,Home & Kitchen,5,399,0,1995.0
+TXN0451,2025-01-24,CUST018,Nagpur,Returning,Jeans,Clothing,5,1299,5,6170.25
+TXN0452,2025-10-11,CUST003,Nashik,New,Storage Box,Home & Kitchen,1,699,5,664.05
+TXN0453,2025-05-05,CUST095,Latur,Returning,Storage Box,Home & Kitchen,5,699,5,3320.25
+TXN0454,2025-01-04,CUST007,Mumbai,Loyal,Jeans,Clothing,2,1299,5,2468.1
+TXN0455,2025-01-01,CUST097,Aurangabad,Loyal,Water Bottle,Home & Kitchen,3,399,15,1017.45
+TXN0456,2025-09-29,CUST108,Nagpur,New,Water Bottle,Home & Kitchen,2,399,0,798.0
+TXN0457,2025-01-23,CUST230,Latur,Returning,Jacket,Clothing,1,2499,0,2499.0
+TXN0458,2025-10-25,CUST130,Mumbai,Loyal,Cookware Set,Home & Kitchen,1,1799,0,1799.0
+TXN0459,2025-10-18,CUST112,Aurangabad,New,Fiction Book,Books,5,299,0,1495.0
+TXN0460,2025-06-11,CUST180,Aurangabad,Returning,Jacket,Clothing,3,2499,5,7122.15
+TXN0461,2025-04-30,CUST242,Mumbai,New,Cookware Set,Home & Kitchen,3,1799,0,5397.0
+TXN0462,2025-03-26,CUST120,Nashik,Returning,Keyboard,Electronics,1,899,5,854.05
+TXN0463,2025-08-20,CUST119,Nashik,New,Headphones,Electronics,2,1499,0,2998.0
+TXN0464,2025-12-27,CUST155,Pune,New,Keyboard,Electronics,3,899,15,2292.45
+TXN0465,2025-12-31,CUST248,Nashik,Returning,Mixer,Home & Kitchen,1,2199,0,2199.0
+TXN0466,2025-03-31,CUST244,Nagpur,Returning,Headphones,Electronics,3,1499,0,4497.0
+TXN0467,2025-02-22,CUST032,Pune,New,T-Shirt,Clothing,4,499,0,1996.0
+TXN0468,2025-07-25,CUST176,Aurangabad,Loyal,Jeans,Clothing,2,1299,0,2598.0
+TXN0469,2025-01-12,CUST051,Aurangabad,Returning,Headphones,Electronics,1,1499,0,1499.0
+TXN0470,2025-03-04,CUST242,Nagpur,New,T-Shirt,Clothing,3,499,0,1497.0
+TXN0471,2025-09-12,CUST098,Aurangabad,Returning,Sneakers,Clothing,4,1999,0,7996.0
+TXN0472,2025-04-06,CUST072,Nagpur,New,Jacket,Clothing,2,2499,0,4998.0
+TXN0473,2025-09-13,CUST226,Latur,Returning,Keyboard,Electronics,3,899,5,2562.15
+TXN0474,2025-07-16,CUST108,Mumbai,Loyal,Wireless Mouse,Electronics,3,599,0,1797.0
+TXN0475,2025-07-03,CUST140,Nagpur,Returning,T-Shirt,Clothing,4,499,5,1896.2
+TXN0476,2025-04-03,CUST082,Latur,New,Cookware Set,Home & Kitchen,3,1799,0,5397.0
+TXN0477,2025-08-30,CUST092,Latur,New,Headphones,Electronics,1,1499,10,1349.1
+TXN0478,2025-12-03,CUST069,Latur,Loyal,T-Shirt,Clothing,2,499,0,998.0
+TXN0479,2025-07-18,CUST240,Mumbai,New,Keyboard,Electronics,5,899,0,4495.0
+TXN0480,2025-10-30,CUST181,Aurangabad,Returning,Jacket,Clothing,3,2499,0,7497.0
+TXN0481,2025-10-05,CUST045,Nagpur,New,Jeans,Clothing,4,1299,0,5196.0
+TXN0482,2025-11-05,CUST006,Latur,Returning,Wireless Mouse,Electronics,2,599,0,1198.0
+TXN0483,2025-04-14,CUST088,Aurangabad,New,Headphones,Electronics,5,1499,0,7495.0
+TXN0484,2025-03-17,CUST181,Mumbai,New,Water Bottle,Home & Kitchen,1,399,10,359.1
+TXN0485,2025-12-27,CUST102,Latur,New,Water Bottle,Home & Kitchen,3,399,15,1017.45
+TXN0486,2025-03-11,CUST188,Nagpur,Loyal,Storage Box,Home & Kitchen,3,699,0,2097.0
+TXN0487,2025-12-29,CUST178,Latur,Returning,Exam Guide,Books,2,399,10,718.2
+TXN0488,2025-06-07,CUST177,Nashik,New,Jeans,Clothing,4,1299,15,4416.6
+TXN0489,2025-07-20,CUST009,Mumbai,Loyal,T-Shirt,Clothing,5,499,10,2245.5
+TXN0490,2025-02-23,CUST037,Nashik,Loyal,Mixer,Home & Kitchen,5,2199,5,10445.25
+TXN0491,2025-06-13,CUST163,Pune,Loyal,Keyboard,Electronics,3,899,0,2697.0
+TXN0492,2025-05-16,CUST064,Aurangabad,New,Cookware Set,Home & Kitchen,1,1799,0,1799.0
+TXN0493,2025-01-01,CUST099,Nagpur,Loyal,Storage Box,Home & Kitchen,1,699,0,699.0
+TXN0494,2025-09-10,CUST090,Latur,Returning,Notebook,Books,4,99,5,376.2
+TXN0495,2025-11-30,CUST058,Mumbai,Returning,USB Cable,Electronics,5,299,15,1270.75
+TXN0496,2025-01-11,CUST067,Pune,New,Wireless Mouse,Electronics,3,599,0,1797.0
+TXN0497,2025-03-24,CUST020,Latur,New,Mixer,Home & Kitchen,4,2199,15,7476.6
+TXN0498,2025-08-09,CUST043,Latur,Returning,Cookware Set,Home & Kitchen,1,1799,15,1529.15
+TXN0499,2025-06-19,CUST250,Mumbai,Returning,T-Shirt,Clothing,1,499,0,499.0
+TXN0500,2025-05-02,CUST013,Nagpur,Loyal,Storage Box,Home & Kitchen,3,699,0,2097.0
+TXN0501,2025-07-04,CUST110,Pune,Returning,Notebook,Books,1,99,0,99.0
+TXN0502,2025-01-14,CUST044,Aurangabad,Returning,Notebook,Books,1,99,0,99.0
+TXN0503,2025-06-07,CUST121,Nagpur,Loyal,USB Cable,Electronics,1,299,5,284.05
+TXN0504,2025-07-18,CUST095,Nagpur,Returning,Water Bottle,Home & Kitchen,5,399,0,1995.0
+TXN0505,2025-05-15,CUST120,Nashik,New,Sneakers,Clothing,1,1999,5,1899.05
+TXN0506,2025-12-23,CUST025,Pune,Loyal,Water Bottle,Home & Kitchen,2,399,15,678.3
+TXN0507,2025-04-27,CUST016,Nagpur,Loyal,Cookware Set,Home & Kitchen,5,1799,10,8095.5
+TXN0508,2025-05-01,CUST077,Pune,Returning,Biography,Books,5,349,5,1657.75
+TXN0509,2025-08-18,CUST243,Mumbai,New,Keyboard,Electronics,1,899,0,899.0
+TXN0510,2025-08-05,CUST175,Nagpur,New,Jeans,Clothing,1,1299,0,1299.0
+TXN0511,2025-02-04,CUST100,Latur,Returning,Jacket,Clothing,3,2499,0,7497.0
+TXN0512,2025-08-23,CUST202,Aurangabad,Loyal,Storage Box,Home & Kitchen,5,699,0,3495.0
+TXN0513,2025-03-18,CUST146,Latur,Loyal,Fiction Book,Books,4,299,0,1196.0
+TXN0514,2025-02-21,CUST223,Latur,Returning,Wireless Mouse,Electronics,5,599,0,2995.0
+TXN0515,2025-12-02,CUST147,Latur,Returning,Exam Guide,Books,4,399,5,1516.2
+TXN0516,2025-07-26,CUST159,Latur,Loyal,Keyboard,Electronics,3,899,0,2697.0
+TXN0517,2025-06-19,CUST061,Pune,Loyal,Fiction Book,Books,4,299,15,1016.6
+TXN0518,2025-01-11,CUST210,Nashik,Returning,Exam Guide,Books,3,399,0,1197.0
+TXN0519,2025-04-27,CUST077,Aurangabad,Returning,Cookware Set,Home & Kitchen,1,1799,0,1799.0
+TXN0520,2025-11-06,CUST023,Mumbai,Returning,Storage Box,Home & Kitchen,4,699,15,2376.6
+TXN0521,2025-09-22,CUST211,Pune,Loyal,Sneakers,Clothing,4,1999,0,7996.0
+TXN0522,2025-12-30,CUST104,Mumbai,Loyal,T-Shirt,Clothing,3,499,10,1347.3
+TXN0523,2025-04-13,CUST064,Pune,Returning,Keyboard,Electronics,2,899,0,1798.0
+TXN0524,2025-05-21,CUST211,Nagpur,Loyal,Headphones,Electronics,2,1499,0,2998.0
+TXN0525,2025-05-04,CUST126,Latur,Returning,Fiction Book,Books,1,299,0,299.0
+TXN0526,2025-10-10,CUST089,Mumbai,Returning,Sneakers,Clothing,5,1999,0,9995.0
+TXN0527,2025-07-17,CUST042,Latur,New,Headphones,Electronics,1,1499,0,1499.0
+TXN0528,2025-05-18,CUST105,Latur,New,Jeans,Clothing,2,1299,15,2208.3
+TXN0529,2025-11-28,CUST154,Pune,New,USB Cable,Electronics,2,299,0,598.0
+TXN0530,2025-08-05,CUST219,Nashik,Returning,Storage Box,Home & Kitchen,3,699,5,1992.15
+TXN0531,2025-06-04,CUST134,Latur,Returning,Mixer,Home & Kitchen,4,2199,15,7476.6
+TXN0532,2025-12-06,CUST144,Aurangabad,Loyal,Wireless Mouse,Electronics,5,599,0,2995.0
+TXN0533,2025-09-04,CUST087,Nashik,Loyal,Storage Box,Home & Kitchen,1,699,0,699.0
+TXN0534,2025-12-02,CUST244,Aurangabad,Returning,Storage Box,Home & Kitchen,3,699,15,1782.45
+TXN0535,2025-05-04,CUST207,Latur,Returning,Jeans,Clothing,5,1299,0,6495.0
+TXN0536,2025-12-02,CUST076,Nashik,Returning,Mixer,Home & Kitchen,1,2199,5,2089.05
+TXN0537,2025-10-26,CUST147,Mumbai,Returning,Biography,Books,1,349,15,296.65
+TXN0538,2025-09-17,CUST217,Mumbai,Loyal,Sneakers,Clothing,3,1999,0,5997.0
+TXN0539,2025-08-30,CUST190,,Loyal,Jacket,Clothing,1,2499,0,2499.0
+TXN0540,2025-04-24,CUST058,Aurangabad,Returning,Jacket,Clothing,1,2499,0,2499.0
+TXN0541,2025-05-14,CUST076,Nagpur,New,Exam Guide,Books,3,399,10,1077.3
+TXN0542,2025-10-25,CUST019,Nagpur,New,Fiction Book,Books,5,299,10,1345.5
+TXN0543,2025-06-02,CUST014,Mumbai,New,USB Cable,Electronics,5,299,5,1420.25
+TXN0544,2025-10-19,CUST037,Nashik,Loyal,Jacket,Clothing,4,2499,5,9496.2
+TXN0545,2025-06-20,CUST046,Nashik,,T-Shirt,Clothing,4,499,15,1696.6
+TXN0546,2025-05-21,CUST195,Mumbai,Loyal,Wireless Mouse,Electronics,4,599,0,2396.0
+TXN0547,2025-03-08,CUST112,Aurangabad,Returning,Sneakers,Clothing,1,1999,10,1799.1
+TXN0548,2025-07-16,CUST010,Latur,New,Biography,Books,4,349,0,1396.0
+TXN0549,2025-09-29,CUST005,Aurangabad,New,Water Bottle,Home & Kitchen,3,399,0,1197.0
+TXN0550,2025-06-09,CUST027,Nagpur,Loyal,Jeans,Clothing,3,1299,0,3897.0
+TXN0551,2025-01-24,CUST243,Nashik,Returning,Mixer,Home & Kitchen,1,2199,0,2199.0
+TXN0552,2025-06-25,CUST092,Mumbai,New,Cookware Set,Home & Kitchen,2,1799,5,3418.1
+TXN0553,2025-04-25,CUST034,Mumbai,Loyal,Fiction Book,Books,2,299,15,508.3
+TXN0554,2025-07-07,CUST167,Pune,Returning,Keyboard,Electronics,1,899,15,764.15
+TXN0555,2025-01-25,CUST028,Aurangabad,New,Water Bottle,Home & Kitchen,5,399,15,1695.75
+TXN0556,2025-08-16,CUST032,Latur,Returning,Wireless Mouse,Electronics,4,599,5,2276.2
+TXN0557,2025-12-22,CUST162,Pune,Returning,Notebook,Books,2,99,15,168.3
+TXN0558,2025-05-19,CUST156,Aurangabad,New,Fiction Book,Books,5,299,10,1345.5
+TXN0559,2025-11-13,CUST073,Pune,New,Fiction Book,Books,5,299,0,1495.0
+TXN0560,2025-04-13,CUST213,Latur,New,Notebook,Books,5,99,0,495.0
+TXN0561,2025-03-24,CUST141,Nagpur,New,Cookware Set,Home & Kitchen,3,1799,0,5397.0
+TXN0562,2025-01-02,CUST172,Pune,New,Exam Guide,Books,2,399,0,798.0
+TXN0563,2025-09-19,CUST186,Aurangabad,New,Notebook,Books,1,99,0,99.0
+TXN0564,2025-06-01,CUST119,Pune,New,Mixer,Home & Kitchen,4,2199,0,8796.0
+TXN0565,2025-07-04,CUST081,Nagpur,,T-Shirt,Clothing,3,499,15,1272.45
+TXN0566,2025-01-05,CUST170,Aurangabad,New,Wireless Mouse,Electronics,1,599,0,599.0
+TXN0567,2025-11-15,CUST225,Aurangabad,New,Storage Box,Home & Kitchen,4,699,0,2796.0
+TXN0568,2025-02-28,CUST103,Nagpur,Returning,Storage Box,Home & Kitchen,2,699,5,1328.1
+TXN0569,2025-11-29,CUST029,Mumbai,Loyal,Biography,Books,4,349,0,1396.0
+TXN0570,2025-08-02,CUST124,Latur,Loyal,Keyboard,Electronics,1,899,10,809.1
+TXN0571,2025-07-14,CUST157,Pune,Loyal,Notebook,Books,5,99,0,495.0
+TXN0572,2025-02-27,CUST113,Pune,New,Sneakers,Clothing,4,1999,5,7596.2
+TXN0573,2025-12-27,CUST135,,Loyal,Storage Box,Home & Kitchen,1,699,15,594.15
+TXN0574,2025-09-25,CUST180,Latur,New,Jacket,Clothing,5,2499,15,10620.75
+TXN0575,2025-06-27,CUST174,Aurangabad,Returning,Notebook,Books,4,99,15,336.6
+TXN0576,2025-11-26,CUST130,Nagpur,Returning,T-Shirt,Clothing,1,499,0,499.0
+TXN0577,2025-06-14,CUST085,Nashik,New,T-Shirt,Clothing,4,499,0,1996.0
+TXN0578,2025-05-01,CUST118,Nagpur,Loyal,Sneakers,Clothing,4,1999,0,7996.0
+TXN0579,2025-08-17,CUST031,Nagpur,Loyal,Fiction Book,Books,4,299,0,1196.0
+TXN0580,2025-07-31,CUST143,Latur,New,Wireless Mouse,Electronics,4,599,0,2396.0
+TXN0581,2025-10-15,CUST168,Aurangabad,Returning,Headphones,Electronics,5,1499,0,7495.0
+TXN0582,2025-04-25,CUST085,Latur,Loyal,Storage Box,Home & Kitchen,1,699,5,664.05
+TXN0583,2025-02-28,CUST195,Aurangabad,New,Exam Guide,Books,4,399,0,1596.0
+TXN0584,2025-11-21,CUST141,Latur,Returning,Headphones,Electronics,3,1499,0,4497.0
+TXN0585,2025-09-10,CUST211,Aurangabad,Loyal,Wireless Mouse,Electronics,2,599,0,1198.0
+TXN0586,2025-11-09,CUST049,Pune,Returning,Fiction Book,Books,3,299,0,897.0
+TXN0587,2025-06-23,CUST194,Nagpur,New,Sneakers,Clothing,2,1999,0,3998.0
+TXN0588,2025-12-04,CUST245,Latur,New,USB Cable,Electronics,4,299,10,1076.4
+TXN0589,2025-01-25,CUST240,Nagpur,Loyal,Fiction Book,Books,5,299,10,1345.5
+TXN0590,2025-03-30,CUST209,Mumbai,New,Notebook,Books,5,99,15,420.75
+TXN0591,2025-07-16,CUST156,Aurangabad,New,Exam Guide,Books,5,399,5,1895.25
+TXN0592,2025-05-31,CUST207,Mumbai,New,Cookware Set,Home & Kitchen,3,1799,5,5127.15
+TXN0593,2025-06-10,CUST189,Latur,Loyal,Exam Guide,Books,5,399,15,1695.75
+TXN0594,2025-11-16,CUST075,Aurangabad,Returning,Jeans,Clothing,2,1299,15,2208.3
+TXN0595,2025-10-05,CUST164,Nashik,Loyal,Jeans,Clothing,5,1299,15,5520.75
+TXN0596,2025-09-03,CUST147,Aurangabad,Loyal,Headphones,Electronics,5,1499,10,6745.5
+TXN0597,2025-01-07,CUST028,Pune,Returning,Exam Guide,Books,4,399,10,1436.4
+TXN0598,2025-04-13,CUST193,Mumbai,Returning,T-Shirt,Clothing,1,499,0,499.0
+TXN0599,2025-12-20,CUST053,Latur,New,Mixer,Home & Kitchen,1,2199,0,2199.0
+TXN0600,2025-11-12,CUST190,Latur,New,Cookware Set,Home & Kitchen,1,1799,15,1529.15
+TXN0601,2025-12-23,CUST178,Aurangabad,New,Notebook,Books,5,99,0,495.0
+TXN0602,2025-12-17,CUST248,Latur,New,Biography,Books,4,349,0,1396.0
+TXN0603,2025-11-14,CUST213,Mumbai,Loyal,Headphones,Electronics,2,1499,5,2848.1
+TXN0604,2025-05-31,CUST046,Aurangabad,New,Mixer,Home & Kitchen,2,2199,5,4178.1
+TXN0605,2025-03-03,CUST011,Nagpur,Returning,Jeans,Clothing,5,1299,5,6170.25
+TXN0606,2025-10-27,CUST002,Nashik,Returning,Mixer,Home & Kitchen,2,2199,0,4398.0
+TXN0607,2025-06-15,CUST014,Aurangabad,Loyal,T-Shirt,Clothing,2,499,10,898.2
+TXN0608,2025-10-09,CUST019,Aurangabad,Returning,Cookware Set,Home & Kitchen,5,1799,0,8995.0
+TXN0609,2025-02-04,CUST041,Nagpur,Loyal,Jeans,Clothing,5,1299,10,5845.5
+TXN0610,2025-04-24,CUST170,Nashik,Returning,Fiction Book,Books,3,299,0,897.0
+TXN0611,2025-11-13,CUST122,Latur,Loyal,Storage Box,Home & Kitchen,2,699,10,1258.2
+TXN0612,2025-08-17,CUST232,Aurangabad,Loyal,Wireless Mouse,Electronics,3,599,0,1797.0
+TXN0613,2025-07-15,CUST099,Nashik,Loyal,T-Shirt,Clothing,3,499,0,1497.0
+TXN0614,2025-07-11,CUST206,Latur,Returning,Water Bottle,Home & Kitchen,5,399,10,1795.5
+TXN0615,2025-11-30,CUST083,Latur,New,Fiction Book,Books,3,299,0,897.0
+TXN0616,2025-10-01,CUST161,Pune,New,Keyboard,Electronics,5,899,0,4495.0
+TXN0617,2025-04-16,CUST213,Aurangabad,Loyal,Sneakers,Clothing,1,1999,10,1799.1
+TXN0618,2025-01-13,CUST184,Nashik,New,Fiction Book,Books,2,299,5,568.1
+TXN0619,2025-04-02,CUST143,Pune,Loyal,Wireless Mouse,Electronics,1,599,0,599.0
+TXN0620,2025-07-18,CUST162,Nagpur,Returning,Jacket,Clothing,4,2499,5,9496.2
+TXN0621,2025-12-11,CUST137,Pune,Loyal,Water Bottle,Home & Kitchen,4,399,0,1596.0
+TXN0622,2025-07-03,CUST028,Nashik,Loyal,Wireless Mouse,Electronics,1,599,10,539.1
+TXN0623,2025-08-13,CUST102,Aurangabad,New,Water Bottle,Home & Kitchen,3,399,5,1137.15
+TXN0624,2025-04-23,CUST192,Nagpur,Loyal,Notebook,Books,5,99,0,495.0
+TXN0625,2025-12-13,CUST166,Nashik,New,Mixer,Home & Kitchen,3,2199,15,5607.45
+TXN0626,2025-01-03,CUST153,Nagpur,Loyal,T-Shirt,Clothing,1,499,10,449.1
+TXN0627,2025-06-26,CUST106,Aurangabad,Loyal,Headphones,Electronics,2,1499,0,2998.0
+TXN0628,2025-04-24,CUST214,Nashik,New,Jeans,Clothing,2,1299,10,2338.2
+TXN0629,2025-01-28,CUST119,,Loyal,Keyboard,Electronics,5,899,10,4045.5
+TXN0630,2025-05-09,CUST051,Aurangabad,Loyal,Headphones,Electronics,1,1499,0,1499.0
+TXN0631,2025-03-07,CUST168,Mumbai,New,Exam Guide,Books,3,399,15,1017.45
+TXN0632,2025-06-12,CUST116,Nashik,Loyal,Water Bottle,Home & Kitchen,2,399,5,758.1
+TXN0633,2025-10-18,CUST207,Nashik,Returning,Mixer,Home & Kitchen,5,2199,0,10995.0
+TXN0634,2025-05-07,CUST183,Aurangabad,Loyal,T-Shirt,Clothing,3,499,0,1497.0
+TXN0635,2025-03-10,CUST188,Nashik,Returning,Exam Guide,Books,3,399,15,1017.45
+TXN0636,2025-06-06,CUST142,Pune,New,Biography,Books,3,349,5,994.65
+TXN0637,2025-10-03,CUST068,Aurangabad,Loyal,Headphones,Electronics,2,1499,0,2998.0
+TXN0638,2025-09-17,CUST008,Latur,Loyal,Wireless Mouse,Electronics,1,599,15,509.15
+TXN0639,2025-10-10,CUST140,Latur,Returning,Notebook,Books,1,99,0,99.0
+TXN0640,2025-04-25,CUST188,Nashik,New,Jacket,Clothing,4,2499,10,8996.4
+TXN0641,2025-07-06,CUST003,Aurangabad,New,Fiction Book,Books,4,299,10,1076.4
+TXN0642,2025-03-23,CUST145,Latur,Loyal,Jeans,Clothing,4,1299,0,5196.0
+TXN0643,2025-01-21,CUST195,Nagpur,New,Sneakers,Clothing,3,1999,0,5997.0
+TXN0644,2025-04-30,CUST172,Mumbai,Loyal,Headphones,Electronics,3,1499,0,4497.0
+TXN0645,2025-08-21,CUST011,Aurangabad,Returning,Cookware Set,Home & Kitchen,4,1799,0,7196.0
+TXN0646,2025-10-24,CUST146,Mumbai,Returning,Headphones,Electronics,3,1499,10,4047.3
+TXN0647,2025-12-01,CUST133,Nashik,Returning,Exam Guide,Books,5,399,0,1995.0
+TXN0648,2025-06-26,CUST203,Nagpur,Loyal,Sneakers,Clothing,3,1999,5,5697.15
+TXN0649,2025-03-26,CUST020,Latur,Loyal,Keyboard,Electronics,4,899,0,3596.0
+TXN0650,2025-04-06,CUST093,Latur,Loyal,Mixer,Home & Kitchen,2,2199,0,4398.0
+TXN0651,2025-06-19,CUST030,Nagpur,Loyal,Keyboard,Electronics,4,899,15,3056.6
+TXN0652,2025-10-30,CUST166,Nagpur,New,Biography,Books,2,349,0,698.0
+TXN0653,2025-10-21,CUST042,Mumbai,Loyal,T-Shirt,Clothing,2,499,10,898.2
+TXN0654,2025-03-27,CUST237,Mumbai,Loyal,Keyboard,Electronics,1,899,0,899.0
+TXN0655,2025-02-13,CUST115,Latur,Returning,Fiction Book,Books,3,299,0,897.0
+TXN0656,2025-07-30,CUST037,Latur,New,Notebook,Books,2,99,10,178.2
+TXN0657,2025-08-21,CUST152,Pune,New,Mixer,Home & Kitchen,3,2199,10,5937.3
+TXN0658,2025-02-25,CUST052,Latur,Loyal,Biography,Books,2,349,0,698.0
+TXN0659,2025-02-19,CUST122,Latur,Loyal,Notebook,Books,5,99,0,495.0
+TXN0660,2025-09-04,CUST034,Latur,Loyal,Wireless Mouse,Electronics,1,599,15,509.15
+TXN0661,2025-08-04,CUST224,Pune,Loyal,USB Cable,Electronics,5,299,0,1495.0
+TXN0662,2025-07-15,CUST151,Aurangabad,Loyal,Notebook,Books,4,99,0,396.0
+TXN0663,2025-05-11,CUST197,Mumbai,New,USB Cable,Electronics,2,299,5,568.1
+TXN0664,2025-04-07,CUST182,Aurangabad,New,Cookware Set,Home & Kitchen,3,1799,0,5397.0
+TXN0665,2025-12-02,CUST177,Nashik,Returning,Wireless Mouse,Electronics,4,599,0,2396.0
+TXN0666,2025-08-07,CUST150,Nashik,Returning,Water Bottle,Home & Kitchen,2,399,15,678.3
+TXN0667,2025-05-22,CUST102,Mumbai,Returning,Exam Guide,Books,5,399,15,1695.75
+TXN0668,2025-10-14,CUST124,Nashik,Returning,Notebook,Books,3,99,10,267.3
+TXN0669,2025-12-04,CUST192,Mumbai,Returning,Cookware Set,Home & Kitchen,2,1799,0,3598.0
+TXN0670,2025-09-18,CUST202,Nashik,Loyal,T-Shirt,Clothing,2,499,5,948.1
+TXN0671,2025-11-22,CUST206,Pune,New,Keyboard,Electronics,4,899,0,3596.0
+TXN0672,2025-02-02,CUST057,Nashik,New,Biography,Books,1,349,0,349.0
+TXN0673,2025-11-11,CUST134,Nashik,Loyal,USB Cable,Electronics,4,299,15,1016.6
+TXN0674,2025-08-13,CUST052,Aurangabad,Loyal,Keyboard,Electronics,4,899,0,3596.0
+TXN0675,2025-11-03,CUST133,Aurangabad,New,Mixer,Home & Kitchen,1,2199,10,1979.1
+TXN0676,2025-05-03,CUST001,Mumbai,New,T-Shirt,Clothing,3,499,15,1272.45
+TXN0677,2025-12-09,CUST104,Latur,New,Cookware Set,Home & Kitchen,3,1799,5,5127.15
+TXN0678,2025-10-09,CUST186,Latur,Loyal,Wireless Mouse,Electronics,1,599,0,599.0
+TXN0679,2025-04-26,CUST247,Mumbai,Returning,Storage Box,Home & Kitchen,3,699,10,1887.3
+TXN0680,2025-03-31,CUST130,Pune,Loyal,Fiction Book,Books,3,299,5,852.15
+TXN0681,2025-03-01,CUST245,Nashik,Loyal,Headphones,Electronics,3,1499,10,4047.3
+TXN0682,2025-10-16,CUST198,Mumbai,Returning,Cookware Set,Home & Kitchen,4,1799,5,6836.2
+TXN0683,2025-01-15,CUST030,Nashik,New,Biography,Books,5,349,5,1657.75
+TXN0684,2025-06-11,CUST245,Nashik,Loyal,Notebook,Books,2,99,5,188.1
+TXN0685,2025-05-28,CUST103,Aurangabad,Loyal,Headphones,Electronics,2,1499,0,2998.0
+TXN0686,2025-04-02,CUST081,Nashik,New,Water Bottle,Home & Kitchen,5,399,5,1895.25
+TXN0687,2025-09-13,CUST052,Mumbai,Loyal,Mixer,Home & Kitchen,2,2199,15,3738.3
+TXN0688,2025-04-28,CUST214,Mumbai,Loyal,Jacket,Clothing,2,2499,0,4998.0
+TXN0689,2025-03-03,CUST174,Aurangabad,Returning,Mixer,Home & Kitchen,1,2199,0,2199.0
+TXN0690,2025-07-10,CUST081,Nagpur,Loyal,Wireless Mouse,Electronics,4,599,10,2156.4
+TXN0691,2025-09-19,CUST102,Mumbai,Loyal,Cookware Set,Home & Kitchen,2,1799,0,3598.0
+TXN0692,2025-08-05,CUST241,Latur,New,T-Shirt,Clothing,5,499,5,2370.25
+TXN0693,2025-08-23,CUST179,Latur,Returning,Cookware Set,Home & Kitchen,2,1799,0,3598.0
+TXN0694,2025-12-12,CUST098,Latur,New,Water Bottle,Home & Kitchen,1,399,0,399.0
+TXN0695,2025-05-13,CUST141,Nashik,New,Storage Box,Home & Kitchen,5,699,0,3495.0
+TXN0696,2025-06-25,CUST048,Nagpur,Returning,Cookware Set,Home & Kitchen,5,1799,0,8995.0
+TXN0697,2025-07-06,CUST072,Nagpur,New,Sneakers,Clothing,3,1999,5,5697.15
+TXN0698,2025-05-19,CUST143,Nagpur,Returning,Jeans,Clothing,1,1299,0,1299.0
+TXN0699,2025-08-31,CUST046,Nagpur,Returning,Jeans,Clothing,2,1299,0,2598.0
+TXN0700,2025-06-03,CUST144,Latur,New,Jacket,Clothing,4,2499,0,9996.0
+TXN0701,2025-01-31,CUST209,Nashik,Returning,Fiction Book,Books,2,299,0,598.0
+TXN0702,2025-05-14,CUST093,Latur,Loyal,USB Cable,Electronics,3,299,0,897.0
+TXN0703,2025-07-30,CUST090,Aurangabad,Loyal,Storage Box,Home & Kitchen,1,699,0,699.0
+TXN0704,2025-07-01,CUST173,Latur,Returning,Jeans,Clothing,3,1299,0,3897.0
+TXN0705,2025-11-11,CUST119,Aurangabad,New,Fiction Book,Books,4,299,0,1196.0
+TXN0706,2025-11-20,CUST147,Nagpur,New,Jacket,Clothing,4,2499,10,8996.4
+TXN0707,2025-04-27,CUST082,,Returning,Keyboard,Electronics,3,899,0,2697.0
+TXN0708,2025-08-16,CUST192,Latur,Loyal,Cookware Set,Home & Kitchen,3,1799,0,5397.0
+TXN0709,2025-04-05,CUST033,Aurangabad,New,Biography,Books,2,349,0,698.0
+TXN0710,2025-03-27,CUST027,Pune,New,Water Bottle,Home & Kitchen,2,399,5,758.1
+TXN0711,2025-07-23,CUST196,Pune,New,Fiction Book,Books,1,299,10,269.1
+TXN0712,2025-12-02,CUST080,Mumbai,New,Mixer,Home & Kitchen,1,2199,5,2089.05
+TXN0713,2025-03-09,CUST215,Mumbai,New,Cookware Set,Home & Kitchen,2,1799,10,3238.2
+TXN0714,2025-09-01,CUST250,Latur,Returning,Headphones,Electronics,3,1499,5,4272.15
+TXN0715,2025-04-01,CUST153,Nagpur,Loyal,Notebook,Books,5,99,10,445.5
+TXN0716,2025-09-04,CUST059,Pune,Returning,Exam Guide,Books,3,399,10,1077.3
+TXN0717,2025-05-14,CUST078,Pune,New,Storage Box,Home & Kitchen,4,699,0,2796.0
+TXN0718,2025-08-29,CUST003,Aurangabad,Returning,Jacket,Clothing,3,2499,10,6747.3
+TXN0719,2025-08-09,CUST153,Mumbai,New,Exam Guide,Books,1,399,0,399.0
+TXN0720,2025-10-15,CUST102,Mumbai,,Mixer,Home & Kitchen,4,2199,5,8356.2
+TXN0721,2025-05-15,CUST109,Aurangabad,New,Biography,Books,2,349,0,698.0
+TXN0722,2025-05-18,CUST049,Pune,New,Storage Box,Home & Kitchen,5,699,5,3320.25
+TXN0723,2025-11-23,CUST159,Nagpur,Returning,Jacket,Clothing,1,2499,5,2374.05
+TXN0724,2025-01-10,CUST013,Latur,New,Notebook,Books,3,99,0,297.0
+TXN0725,2025-05-18,CUST184,Nagpur,Loyal,T-Shirt,Clothing,3,499,0,1497.0
+TXN0726,2025-03-19,CUST127,Mumbai,Returning,Keyboard,Electronics,1,899,0,899.0
+TXN0727,2025-07-10,CUST179,Pune,Returning,Exam Guide,Books,4,399,5,1516.2
+TXN0728,2025-05-17,CUST019,Latur,Returning,Keyboard,Electronics,1,899,5,854.05
+TXN0729,2025-07-15,CUST032,Aurangabad,New,Jeans,Clothing,3,1299,0,3897.0
+TXN0730,2025-01-18,CUST118,Aurangabad,,Biography,Books,2,349,0,698.0
+TXN0731,2025-12-15,CUST240,Nashik,New,Sneakers,Clothing,4,1999,0,7996.0
+TXN0732,2025-09-04,CUST077,Mumbai,Returning,Wireless Mouse,Electronics,3,599,15,1527.45
+TXN0733,2025-05-01,CUST112,Nashik,New,Keyboard,Electronics,1,899,15,764.15
+TXN0734,2025-03-03,CUST203,Mumbai,New,Jacket,Clothing,5,2499,5,11870.25
+TXN0735,2025-03-21,CUST198,Pune,New,USB Cable,Electronics,5,299,0,1495.0
+TXN0736,2025-12-18,CUST087,Aurangabad,New,Sneakers,Clothing,1,1999,10,1799.1
+TXN0737,2025-12-26,CUST203,Pune,New,Headphones,Electronics,2,1499,10,2698.2
+TXN0738,2025-10-13,CUST194,Nashik,Returning,Notebook,Books,3,99,15,252.45
+TXN0739,2025-07-03,CUST035,Nashik,New,T-Shirt,Clothing,4,499,15,1696.6
+TXN0740,2025-05-31,CUST179,Nagpur,New,Biography,Books,5,349,10,1570.5
+TXN0741,2025-08-28,CUST223,Latur,Loyal,Jacket,Clothing,3,2499,0,7497.0
+TXN0742,2025-03-21,CUST076,Nashik,Loyal,T-Shirt,Clothing,5,499,5,2370.25
+TXN0743,2025-11-23,CUST098,Aurangabad,New,Cookware Set,Home & Kitchen,1,1799,10,1619.1
+TXN0744,2025-05-03,CUST185,Pune,Loyal,Headphones,Electronics,5,1499,0,7495.0
+TXN0745,2025-12-16,CUST197,Latur,New,Notebook,Books,5,99,5,470.25
+TXN0746,2025-11-25,CUST029,Pune,Loyal,Storage Box,Home & Kitchen,4,699,0,2796.0
+TXN0747,2025-04-02,CUST052,Pune,Returning,Wireless Mouse,Electronics,2,599,0,1198.0
+TXN0748,2025-10-20,CUST215,Nagpur,Loyal,T-Shirt,Clothing,1,499,15,424.15
+TXN0749,2025-07-07,CUST156,Aurangabad,New,Exam Guide,Books,1,399,0,399.0
+TXN0750,2025-02-10,CUST206,Aurangabad,New,Keyboard,Electronics,4,899,5,3416.2
+TXN0751,2025-12-29,CUST211,Latur,Returning,Cookware Set,Home & Kitchen,3,1799,0,5397.0
+TXN0752,2025-02-09,CUST246,Latur,New,Wireless Mouse,Electronics,3,599,0,1797.0
+TXN0753,2025-07-17,CUST050,Latur,Loyal,Keyboard,Electronics,5,899,0,4495.0
+TXN0754,2025-10-13,CUST192,Pune,Loyal,Jeans,Clothing,5,1299,5,6170.25
+TXN0755,2025-02-23,CUST203,Mumbai,Loyal,Cookware Set,Home & Kitchen,4,1799,0,7196.0
+TXN0756,2025-10-01,CUST114,Nashik,Returning,Exam Guide,Books,2,399,10,718.2
+TXN0757,2025-11-21,CUST212,Aurangabad,Returning,Storage Box,Home & Kitchen,4,699,5,2656.2
+TXN0758,2025-10-09,CUST066,Nashik,Returning,Jeans,Clothing,4,1299,15,4416.6
+TXN0759,2025-01-18,CUST153,Pune,Loyal,Biography,Books,1,349,0,349.0
+TXN0760,2025-06-03,CUST055,Nashik,New,Jacket,Clothing,1,2499,0,2499.0
+TXN0761,2025-01-20,CUST092,Mumbai,New,Mixer,Home & Kitchen,1,2199,5,2089.05
+TXN0762,2025-05-08,CUST066,Nashik,New,Storage Box,Home & Kitchen,5,699,0,3495.0
+TXN0763,2025-06-16,CUST045,Nagpur,Loyal,Notebook,Books,1,99,5,94.05
+TXN0764,2025-10-23,CUST021,Pune,Returning,Headphones,Electronics,1,1499,5,1424.05
+TXN0765,2025-03-03,CUST192,Aurangabad,Loyal,Cookware Set,Home & Kitchen,4,1799,0,7196.0
+TXN0766,2025-06-06,CUST011,Nashik,Loyal,USB Cable,Electronics,1,299,10,269.1
+TXN0767,2025-12-24,CUST040,Pune,Loyal,Jacket,Clothing,5,2499,0,12495.0
+TXN0768,2025-10-22,CUST024,Mumbai,Returning,Biography,Books,5,349,10,1570.5
+TXN0769,2025-03-09,CUST022,Nagpur,Loyal,Cookware Set,Home & Kitchen,2,1799,0,3598.0
+TXN0770,2025-02-13,CUST129,Nagpur,Loyal,USB Cable,Electronics,3,299,5,852.15
+TXN0771,2025-10-14,CUST125,Nagpur,Loyal,Jeans,Clothing,4,1299,0,5196.0
+TXN0772,2025-02-06,CUST199,Nagpur,Returning,Jeans,Clothing,2,1299,0,2598.0
+TXN0773,2025-08-05,CUST090,Mumbai,Returning,Wireless Mouse,Electronics,4,599,0,2396.0
+TXN0774,2025-03-28,CUST158,Nagpur,Loyal,Water Bottle,Home & Kitchen,3,399,0,1197.0
+TXN0775,2025-04-30,CUST176,Nashik,New,Sneakers,Clothing,1,1999,0,1999.0
+TXN0776,2025-05-05,CUST238,Mumbai,Returning,Wireless Mouse,Electronics,1,599,10,539.1
+TXN0777,2025-06-06,CUST121,Pune,Returning,Headphones,Electronics,1,1499,5,1424.05
+TXN0778,2025-10-07,CUST193,Nashik,Loyal,Jeans,Clothing,2,1299,10,2338.2
+TXN0779,2025-07-12,CUST232,Aurangabad,Loyal,Notebook,Books,1,99,10,89.1
+TXN0780,2025-01-31,CUST052,Aurangabad,Loyal,Headphones,Electronics,2,1499,0,2998.0
+TXN0781,2025-12-02,CUST018,Nagpur,Loyal,Water Bottle,Home & Kitchen,4,399,0,1596.0
+TXN0782,2025-01-10,CUST223,Aurangabad,Returning,Storage Box,Home & Kitchen,1,699,0,699.0
+TXN0783,2025-12-30,CUST232,Nashik,Returning,Sneakers,Clothing,5,1999,0,9995.0
+TXN0784,2025-09-14,CUST144,Aurangabad,New,Keyboard,Electronics,2,899,5,1708.1
+TXN0785,2025-06-06,CUST126,Nagpur,Loyal,Keyboard,Electronics,5,899,0,4495.0
+TXN0786,2025-12-17,CUST091,Aurangabad,Returning,T-Shirt,Clothing,3,499,0,1497.0
+TXN0787,2025-11-17,CUST225,Nagpur,New,Jacket,Clothing,1,2499,0,2499.0
+TXN0788,2025-06-24,CUST169,Mumbai,New,Mixer,Home & Kitchen,2,2199,5,4178.1
+TXN0789,2025-05-04,CUST040,Nagpur,Returning,Notebook,Books,4,99,10,356.4
+TXN0790,2025-03-09,CUST168,Mumbai,Loyal,Cookware Set,Home & Kitchen,5,1799,0,8995.0
+TXN0791,2025-12-19,CUST231,Latur,New,Jeans,Clothing,3,1299,15,3312.45
+TXN0792,2025-03-22,CUST018,Latur,Loyal,Notebook,Books,5,99,0,495.0
+TXN0793,2025-03-16,CUST008,Nashik,Returning,Keyboard,Electronics,3,899,15,2292.45
+TXN0794,2025-11-23,CUST071,Mumbai,New,Exam Guide,Books,4,399,15,1356.6
+TXN0795,2025-01-14,CUST158,Nashik,Loyal,Keyboard,Electronics,2,899,10,1618.2
+TXN0796,2025-12-18,CUST092,Pune,Loyal,Jeans,Clothing,2,1299,0,2598.0
+TXN0797,2025-11-06,CUST183,Aurangabad,Returning,Notebook,Books,5,99,5,470.25
+TXN0798,2025-08-31,CUST042,Mumbai,New,Sneakers,Clothing,4,1999,0,7996.0
+TXN0799,2025-05-19,CUST057,Aurangabad,Loyal,USB Cable,Electronics,1,299,5,284.05
+TXN0800,2025-04-01,CUST222,Latur,Returning,Jeans,Clothing,1,1299,5,1234.05
+TXN0801,2025-08-07,CUST199,Pune,Loyal,Cookware Set,Home & Kitchen,2,1799,5,3418.1
+TXN0802,2025-11-10,CUST147,Latur,Loyal,Exam Guide,Books,4,399,15,1356.6
+TXN0803,2025-08-22,CUST225,Mumbai,Loyal,Wireless Mouse,Electronics,4,599,0,2396.0
+TXN0804,2025-07-18,CUST196,Aurangabad,New,Fiction Book,Books,5,299,10,1345.5
+TXN0805,2025-07-23,CUST199,Nashik,Returning,Jacket,Clothing,4,2499,0,9996.0
+TXN0806,2025-11-10,CUST177,Latur,New,Sneakers,Clothing,3,1999,0,5997.0
+TXN0807,2025-09-14,CUST047,Latur,Loyal,Biography,Books,1,349,0,349.0
+TXN0808,2025-06-15,CUST007,Mumbai,Returning,Sneakers,Clothing,4,1999,5,7596.2
+TXN0809,2025-05-09,CUST178,Aurangabad,Loyal,Sneakers,Clothing,1,1999,0,1999.0
+TXN0810,2025-02-28,CUST116,Aurangabad,Returning,T-Shirt,Clothing,1,499,15,424.15
+TXN0811,2025-11-10,CUST097,Latur,Returning,USB Cable,Electronics,5,299,0,1495.0
+TXN0812,2025-10-17,CUST221,Mumbai,New,Keyboard,Electronics,3,899,15,2292.45
+TXN0813,2025-08-03,CUST080,Aurangabad,Returning,Jeans,Clothing,1,1299,0,1299.0
+TXN0814,2025-03-09,CUST001,Latur,Returning,Mixer,Home & Kitchen,1,2199,0,2199.0
+TXN0815,2025-09-13,CUST207,,Loyal,USB Cable,Electronics,4,299,10,1076.4
+TXN0816,2025-10-29,CUST122,Nagpur,Returning,Notebook,Books,2,99,15,168.3
+TXN0817,2025-11-04,CUST063,Latur,Returning,Fiction Book,Books,5,299,0,1495.0
+TXN0818,2025-03-17,CUST168,Nashik,New,T-Shirt,Clothing,2,499,0,998.0
+TXN0819,2025-11-05,CUST085,Pune,New,T-Shirt,Clothing,5,499,0,2495.0
+TXN0820,2025-03-24,CUST073,Latur,Loyal,USB Cable,Electronics,2,299,15,508.3
+TXN0821,2025-07-04,CUST024,Nashik,Returning,Sneakers,Clothing,5,1999,0,9995.0
+TXN0822,2025-08-07,CUST017,Nashik,Returning,Cookware Set,Home & Kitchen,1,1799,10,1619.1
+TXN0823,2025-06-18,CUST106,Latur,New,T-Shirt,Clothing,3,499,10,1347.3
+TXN0824,2025-10-20,CUST162,Latur,New,T-Shirt,Clothing,1,499,15,424.15
+TXN0825,2025-11-08,CUST067,Latur,Loyal,Exam Guide,Books,4,399,0,1596.0
+TXN0826,2025-10-16,CUST134,Aurangabad,Loyal,Mixer,Home & Kitchen,5,2199,5,10445.25
+TXN0827,2025-11-09,CUST182,Nashik,New,Biography,Books,2,349,0,698.0
+TXN0828,2025-08-27,CUST204,Pune,Loyal,Wireless Mouse,Electronics,1,599,15,509.15
+TXN0829,2025-01-24,CUST090,Latur,Loyal,Sneakers,Clothing,4,1999,0,7996.0
+TXN0830,2025-12-20,CUST066,Pune,Returning,T-Shirt,Clothing,2,499,0,998.0
+TXN0831,2025-02-28,CUST086,Nashik,Returning,Storage Box,Home & Kitchen,1,699,15,594.15
+TXN0832,2025-06-19,CUST237,Aurangabad,Returning,Keyboard,Electronics,2,899,0,1798.0
+TXN0833,2025-09-04,CUST161,Nagpur,Loyal,Fiction Book,Books,2,299,0,598.0
+TXN0834,2025-01-29,CUST077,Latur,Loyal,Cookware Set,Home & Kitchen,4,1799,10,6476.4
+TXN0835,2025-10-23,CUST085,Nashik,New,Water Bottle,Home & Kitchen,2,399,15,678.3
+TXN0836,2025-06-23,CUST161,Latur,New,Jacket,Clothing,1,2499,5,2374.05
+TXN0837,2025-03-01,CUST181,Nashik,Loyal,Notebook,Books,5,99,0,495.0
+TXN0838,2025-02-14,CUST225,Mumbai,Returning,Headphones,Electronics,4,1499,5,5696.2
+TXN0839,2025-09-26,CUST045,Pune,Returning,Exam Guide,Books,2,399,0,798.0
+TXN0840,2025-08-16,CUST007,Nagpur,Loyal,Keyboard,Electronics,1,899,10,809.1
+TXN0841,2025-09-05,CUST224,Latur,Returning,Jeans,Clothing,3,1299,15,3312.45
+TXN0842,2025-09-22,CUST034,Mumbai,Loyal,Mixer,Home & Kitchen,1,2199,15,1869.15
+TXN0843,2025-09-25,CUST002,Nashik,New,USB Cable,Electronics,4,299,0,1196.0
+TXN0844,2025-01-24,CUST134,Aurangabad,Loyal,Headphones,Electronics,4,1499,0,5996.0
+TXN0845,2025-06-09,CUST229,Mumbai,Returning,Water Bottle,Home & Kitchen,5,399,15,1695.75
+TXN0846,2025-05-22,CUST082,Nagpur,Loyal,Jeans,Clothing,3,1299,10,3507.3
+TXN0847,2025-03-22,CUST030,Pune,Loyal,Headphones,Electronics,2,1499,0,2998.0
+TXN0848,2025-06-29,CUST082,Nashik,New,Keyboard,Electronics,5,899,10,4045.5
+TXN0849,2025-02-06,CUST157,Nashik,Loyal,Mixer,Home & Kitchen,2,2199,0,4398.0
+TXN0850,2025-01-15,CUST232,Aurangabad,New,Fiction Book,Books,2,299,5,568.1
+TXN0851,2025-02-14,CUST101,Mumbai,Loyal,USB Cable,Electronics,1,299,5,284.05
+TXN0852,2025-06-20,CUST183,,Loyal,Exam Guide,Books,3,399,0,1197.0
+TXN0853,2025-03-09,CUST209,Aurangabad,Returning,USB Cable,Electronics,5,299,0,1495.0
+TXN0854,2025-12-17,CUST182,Nagpur,Returning,USB Cable,Electronics,3,299,15,762.45
+TXN0855,2025-11-12,CUST234,Nashik,Returning,Jeans,Clothing,2,1299,0,2598.0
+TXN0856,2025-08-21,CUST008,Pune,Returning,Jacket,Clothing,3,2499,5,7122.15
+TXN0857,2025-08-25,CUST073,Nashik,Loyal,Headphones,Electronics,4,1499,0,5996.0
+TXN0858,2025-02-24,CUST143,Aurangabad,New,T-Shirt,Clothing,4,499,0,1996.0
+TXN0859,2025-10-30,CUST062,Latur,New,Cookware Set,Home & Kitchen,4,1799,5,6836.2
+TXN0860,2025-02-03,CUST054,Aurangabad,Loyal,Sneakers,Clothing,4,1999,0,7996.0
+TXN0861,2025-06-25,CUST178,Mumbai,New,Biography,Books,5,349,10,1570.5
+TXN0862,2025-10-31,CUST119,Nashik,Loyal,USB Cable,Electronics,1,299,10,269.1
+TXN0863,2025-06-07,CUST018,Latur,New,USB Cable,Electronics,2,299,5,568.1
+TXN0864,2025-11-27,CUST016,Pune,New,Exam Guide,Books,4,399,15,1356.6
+TXN0865,2025-12-05,CUST116,Latur,Returning,T-Shirt,Clothing,2,499,0,998.0
+TXN0866,2025-04-16,CUST225,Nashik,Returning,Biography,Books,2,349,15,593.3
+TXN0867,2025-02-15,CUST003,Latur,,Cookware Set,Home & Kitchen,3,1799,10,4857.3
+TXN0868,2025-02-01,CUST231,Latur,New,Notebook,Books,3,99,0,297.0
+TXN0869,2025-05-25,CUST061,Nagpur,Loyal,Headphones,Electronics,1,1499,0,1499.0
+TXN0870,2025-07-27,CUST112,Latur,New,Exam Guide,Books,4,399,5,1516.2
+TXN0871,2025-04-07,CUST099,Nashik,Returning,Sneakers,Clothing,2,1999,10,3598.2
+TXN0872,2025-03-10,CUST019,Aurangabad,New,Jacket,Clothing,2,2499,0,4998.0
+TXN0873,2025-03-11,CUST036,Aurangabad,Returning,Sneakers,Clothing,4,1999,0,7996.0
+TXN0874,2025-04-03,CUST131,Nagpur,Loyal,Biography,Books,5,349,5,1657.75
+TXN0875,2025-04-26,CUST109,Latur,New,Biography,Books,3,349,0,1047.0
+TXN0876,2025-05-18,CUST238,Latur,Loyal,Notebook,Books,5,99,5,470.25
+TXN0877,2025-10-18,CUST181,Nashik,New,Water Bottle,Home & Kitchen,1,399,5,379.05
+TXN0878,2025-09-27,CUST120,Latur,New,Fiction Book,Books,2,299,0,598.0
+TXN0879,2025-11-19,CUST170,Aurangabad,New,Keyboard,Electronics,4,899,15,3056.6
+TXN0880,2025-10-01,CUST121,Nagpur,Loyal,Water Bottle,Home & Kitchen,3,399,0,1197.0
+TXN0881,2025-06-30,CUST075,Mumbai,New,Exam Guide,Books,4,399,0,1596.0
+TXN0882,2025-11-19,CUST149,Mumbai,Loyal,Storage Box,Home & Kitchen,1,699,5,664.05
+TXN0883,2025-01-14,CUST125,Pune,New,Headphones,Electronics,5,1499,0,7495.0
+TXN0884,2025-03-09,CUST072,Nashik,Returning,Headphones,Electronics,3,1499,10,4047.3
+TXN0885,2025-03-31,CUST190,Mumbai,Loyal,Wireless Mouse,Electronics,5,599,10,2695.5
+TXN0886,2025-05-14,CUST061,Nagpur,New,Exam Guide,Books,2,399,15,678.3
+TXN0887,2025-03-16,CUST240,Mumbai,Returning,Headphones,Electronics,1,1499,10,1349.1
+TXN0888,2025-12-05,CUST186,Aurangabad,New,Biography,Books,2,349,5,663.1
+TXN0889,2025-11-25,CUST194,Pune,New,Jacket,Clothing,1,2499,0,2499.0
+TXN0890,2025-09-01,CUST122,Aurangabad,Loyal,Sneakers,Clothing,4,1999,0,7996.0
+TXN0891,2025-08-31,CUST038,Latur,Returning,Sneakers,Clothing,4,1999,0,7996.0
+TXN0892,2025-07-15,CUST081,Latur,Loyal,Headphones,Electronics,4,1499,15,5096.6
+TXN0893,2025-11-23,CUST245,Nagpur,Loyal,Wireless Mouse,Electronics,5,599,0,2995.0
+TXN0894,2025-05-17,CUST066,Aurangabad,Loyal,Storage Box,Home & Kitchen,3,699,0,2097.0
+TXN0895,2025-12-11,CUST198,Mumbai,Loyal,Biography,Books,2,349,10,628.2
+TXN0896,2025-10-08,CUST173,Pune,New,Mixer,Home & Kitchen,3,2199,0,6597.0
+TXN0897,2025-09-26,CUST176,Nagpur,Returning,USB Cable,Electronics,1,299,0,299.0
+TXN0898,2025-04-09,CUST007,Latur,New,Jacket,Clothing,3,2499,0,7497.0
+TXN0899,2025-11-23,CUST182,Pune,New,Keyboard,Electronics,5,899,0,4495.0
+TXN0900,2025-04-05,CUST179,Mumbai,Returning,Sneakers,Clothing,5,1999,0,9995.0
+TXN0901,2025-11-24,CUST237,Nashik,Returning,Cookware Set,Home & Kitchen,1,1799,5,1709.05
+TXN0902,2025-02-07,CUST199,Pune,Returning,Storage Box,Home & Kitchen,2,699,0,1398.0
+TXN0903,2025-05-13,CUST046,Nagpur,New,Exam Guide,Books,1,399,0,399.0
+TXN0904,2025-07-21,CUST166,Nagpur,New,Notebook,Books,5,99,0,495.0
+TXN0905,2025-11-11,CUST028,Nagpur,Loyal,Sneakers,Clothing,2,1999,15,3398.3
+TXN0906,2025-02-07,CUST147,Aurangabad,Returning,Water Bottle,Home & Kitchen,1,399,0,399.0
+TXN0907,2025-03-18,CUST164,Pune,New,Fiction Book,Books,4,299,15,1016.6
+TXN0908,2025-12-25,CUST232,Nagpur,Loyal,Exam Guide,Books,2,399,0,798.0
+TXN0909,2025-08-12,CUST217,Aurangabad,New,USB Cable,Electronics,4,299,5,1136.2
+TXN0910,2025-12-19,CUST032,Latur,Loyal,T-Shirt,Clothing,4,499,5,1896.2
+TXN0911,2025-07-25,CUST162,Aurangabad,New,Storage Box,Home & Kitchen,3,699,0,2097.0
+TXN0912,2025-08-24,CUST166,Mumbai,New,Storage Box,Home & Kitchen,1,699,0,699.0
+TXN0913,2025-06-03,CUST100,Pune,Loyal,USB Cable,Electronics,2,299,15,508.3
+TXN0914,2025-11-20,CUST189,Mumbai,New,Cookware Set,Home & Kitchen,1,1799,5,1709.05
+TXN0915,2025-10-31,CUST126,Nagpur,New,Keyboard,Electronics,1,899,0,899.0
+TXN0916,2025-08-19,CUST010,Nashik,New,Cookware Set,Home & Kitchen,5,1799,0,8995.0
+TXN0917,2025-03-02,CUST207,Aurangabad,Loyal,Water Bottle,Home & Kitchen,4,399,0,1596.0
+TXN0918,2025-04-30,CUST010,Aurangabad,New,Notebook,Books,5,99,0,495.0
+TXN0919,2025-11-13,CUST063,,Loyal,Fiction Book,Books,4,299,0,1196.0
+TXN0920,2025-11-20,CUST232,Nashik,New,T-Shirt,Clothing,2,499,0,998.0
+TXN0921,2025-02-02,CUST030,Nagpur,Loyal,Notebook,Books,5,99,0,495.0
+TXN0922,2025-08-07,CUST208,Aurangabad,Loyal,T-Shirt,Clothing,2,499,0,998.0
+TXN0923,2025-12-17,CUST140,Mumbai,Returning,Exam Guide,Books,1,399,10,359.1
+TXN0924,2025-03-30,CUST017,Pune,Returning,T-Shirt,Clothing,5,499,0,2495.0
+TXN0925,2025-12-23,CUST142,Mumbai,Returning,Sneakers,Clothing,2,1999,0,3998.0
+TXN0926,2025-02-21,CUST157,Nagpur,New,T-Shirt,Clothing,2,499,15,848.3
+TXN0927,2025-01-04,CUST046,Pune,Loyal,USB Cable,Electronics,1,299,0,299.0
+TXN0928,2025-12-21,CUST053,Mumbai,Loyal,Cookware Set,Home & Kitchen,4,1799,0,7196.0
+TXN0929,2025-05-03,CUST157,Aurangabad,New,Cookware Set,Home & Kitchen,4,1799,0,7196.0
+TXN0930,2025-02-15,CUST212,Nashik,Returning,Sneakers,Clothing,5,1999,15,8495.75
+TXN0931,2025-05-01,CUST031,Latur,New,Fiction Book,Books,5,299,0,1495.0
+TXN0932,2025-11-17,CUST054,Nashik,New,Mixer,Home & Kitchen,4,2199,15,7476.6
+TXN0933,2025-12-17,CUST128,Mumbai,New,T-Shirt,Clothing,2,499,5,948.1
+TXN0934,2025-05-26,CUST112,Nashik,Returning,Wireless Mouse,Electronics,3,599,0,1797.0
+TXN0935,2025-01-27,CUST046,Mumbai,New,Fiction Book,Books,1,299,10,269.1
+TXN0936,2025-05-01,CUST114,Latur,Loyal,Fiction Book,Books,1,299,15,254.15
+TXN0937,2025-12-13,CUST059,Pune,Returning,Cookware Set,Home & Kitchen,2,1799,0,3598.0
+TXN0938,2025-07-31,CUST097,Mumbai,New,T-Shirt,Clothing,2,499,0,998.0
+TXN0939,2025-08-12,CUST056,Latur,Returning,Biography,Books,1,349,0,349.0
+TXN0940,2025-03-11,CUST185,Mumbai,Loyal,Sneakers,Clothing,3,1999,5,5697.15
+TXN0941,2025-06-21,CUST009,Aurangabad,Loyal,Storage Box,Home & Kitchen,2,699,0,1398.0
+TXN0942,2025-02-26,CUST118,Nagpur,New,Headphones,Electronics,2,1499,5,2848.1
+TXN0943,2025-11-06,CUST203,Aurangabad,Loyal,Mixer,Home & Kitchen,3,2199,0,6597.0
+TXN0944,2025-07-30,CUST126,Mumbai,Loyal,Jeans,Clothing,1,1299,10,1169.1
+TXN0945,2025-01-08,CUST110,Aurangabad,New,Biography,Books,3,349,15,889.95
+TXN0946,2025-10-24,CUST229,Latur,New,Jacket,Clothing,4,2499,0,9996.0
+TXN0947,2025-01-21,CUST188,Latur,New,USB Cable,Electronics,1,299,5,284.05
+TXN0948,2025-12-23,CUST116,Nagpur,New,Biography,Books,4,349,0,1396.0
+TXN0949,2025-04-22,CUST092,Nashik,New,Wireless Mouse,Electronics,4,599,0,2396.0
+TXN0950,2025-12-09,CUST042,Aurangabad,Returning,Wireless Mouse,Electronics,4,599,0,2396.0
+TXN0951,2025-03-12,CUST104,Mumbai,Returning,USB Cable,Electronics,4,299,15,1016.6
+TXN0952,2025-07-17,CUST086,Latur,New,Fiction Book,Books,1,299,15,254.15
+TXN0953,2025-12-24,CUST139,Latur,New,Cookware Set,Home & Kitchen,3,1799,10,4857.3
+TXN0954,2025-09-21,CUST094,Pune,New,Headphones,Electronics,1,1499,15,1274.15
+TXN0955,2025-11-13,CUST094,Nashik,New,Exam Guide,Books,4,399,0,1596.0
+TXN0956,2025-06-21,CUST139,Pune,Loyal,Keyboard,Electronics,2,899,0,1798.0
+TXN0957,2025-06-14,CUST230,Nashik,Loyal,Notebook,Books,2,99,0,198.0
+TXN0958,2025-02-02,CUST089,Nagpur,Returning,Exam Guide,Books,1,399,0,399.0
+TXN0959,2025-12-14,CUST231,Nashik,Returning,USB Cable,Electronics,5,299,10,1345.5
+TXN0960,2025-08-23,CUST021,Nagpur,New,Water Bottle,Home & Kitchen,2,399,0,798.0
+TXN0961,2025-03-26,CUST029,Aurangabad,New,Water Bottle,Home & Kitchen,1,399,0,399.0
+TXN0962,2025-09-24,CUST006,Nashik,Returning,Notebook,Books,2,99,15,168.3
+TXN0963,2025-08-04,CUST189,Aurangabad,New,Sneakers,Clothing,3,1999,5,5697.15
+TXN0964,2025-01-12,CUST214,Latur,Loyal,Mixer,Home & Kitchen,1,2199,0,2199.0
+TXN0965,2025-06-25,CUST166,Nashik,Returning,Cookware Set,Home & Kitchen,5,1799,15,7645.75
+TXN0966,2025-10-18,CUST230,Nashik,New,Biography,Books,3,349,0,1047.0
+TXN0967,2025-07-10,CUST198,Pune,New,Mixer,Home & Kitchen,4,2199,0,8796.0
+TXN0968,2025-03-27,CUST237,Mumbai,Loyal,Storage Box,Home & Kitchen,4,699,10,2516.4
+TXN0969,2025-12-29,CUST232,Aurangabad,New,Mixer,Home & Kitchen,2,2199,15,3738.3
+TXN0970,2025-01-22,CUST148,Mumbai,Returning,Jeans,Clothing,1,1299,0,1299.0
+TXN0971,2025-04-16,CUST182,Pune,Loyal,Storage Box,Home & Kitchen,2,699,10,1258.2
+TXN0972,2025-07-10,CUST139,Mumbai,Loyal,Storage Box,Home & Kitchen,2,699,5,1328.1
+TXN0973,2025-07-27,CUST197,Mumbai,Returning,Water Bottle,Home & Kitchen,1,399,5,379.05
+TXN0974,2025-10-07,CUST085,Aurangabad,Loyal,Mixer,Home & Kitchen,1,2199,10,1979.1
+TXN0975,2025-10-21,CUST038,Latur,Loyal,Cookware Set,Home & Kitchen,3,1799,15,4587.45
+TXN0976,2025-09-03,CUST036,,Loyal,Exam Guide,Books,1,399,0,399.0
+TXN0977,2025-07-25,CUST216,Mumbai,Returning,Headphones,Electronics,1,1499,10,1349.1
+TXN0978,2025-01-29,CUST165,Mumbai,Loyal,Water Bottle,Home & Kitchen,3,399,10,1077.3
+TXN0979,2025-01-12,CUST138,Nagpur,Loyal,Jacket,Clothing,2,2499,0,4998.0
+TXN0980,2025-09-09,CUST155,Latur,Loyal,USB Cable,Electronics,2,299,0,598.0
+TXN0981,2025-03-17,CUST219,Nagpur,Returning,Headphones,Electronics,4,1499,15,5096.6
+TXN0982,2025-05-26,CUST090,Nashik,Returning,Exam Guide,Books,1,399,0,399.0
+TXN0983,2025-08-01,CUST074,Mumbai,Loyal,Keyboard,Electronics,4,899,5,3416.2
+TXN0984,2025-10-28,CUST023,Mumbai,New,Biography,Books,2,349,10,628.2
+TXN0985,2025-06-21,CUST239,Latur,Returning,Cookware Set,Home & Kitchen,5,1799,0,8995.0
+TXN0986,2025-11-24,CUST107,Mumbai,Loyal,Wireless Mouse,Electronics,4,599,0,2396.0
+TXN0987,2025-04-06,CUST075,Latur,Returning,Notebook,Books,2,99,5,188.1
+TXN0988,2025-06-05,CUST144,Aurangabad,Returning,Headphones,Electronics,5,1499,5,7120.25
+TXN0989,2025-03-20,CUST077,Aurangabad,Loyal,T-Shirt,Clothing,1,499,0,499.0
+TXN0990,2025-08-02,CUST126,Aurangabad,Loyal,Fiction Book,Books,3,299,0,897.0
+TXN0991,2025-05-22,CUST249,Pune,Loyal,T-Shirt,Clothing,1,499,5,474.05
+TXN0992,2025-08-12,CUST161,Aurangabad,Returning,Cookware Set,Home & Kitchen,5,1799,0,8995.0
+TXN0993,2025-10-22,CUST217,Nashik,New,Headphones,Electronics,5,1499,0,7495.0
+TXN0994,2025-08-25,CUST035,Nashik,New,Keyboard,Electronics,3,899,15,2292.45
+TXN0995,2025-08-03,CUST234,Nashik,New,Headphones,Electronics,3,1499,15,3822.45
+TXN0996,2025-11-24,CUST132,Mumbai,Loyal,Storage Box,Home & Kitchen,5,699,0,3495.0
+TXN0997,2025-03-27,CUST083,Nashik,Loyal,T-Shirt,Clothing,5,499,10,2245.5
+TXN0998,2025-02-19,CUST149,Nashik,New,Storage Box,Home & Kitchen,3,699,10,1887.3
+TXN0999,2025-05-25,CUST200,Nagpur,Returning,Keyboard,Electronics,5,899,0,4495.0
+TXN1000,2025-04-22,CUST129,Mumbai,New,Mixer,Home & Kitchen,1,2199,0,2199.0
